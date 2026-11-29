@@ -179,6 +179,31 @@
       "title": "I'm Scared of AI",
       "norm_title": "i m scared of ai",
       "date": "2026-11-28"
+    },
+    "https://malspark.com/blog/malicious-gguf-models-hugging-face": {
+      "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+      "norm_title": "gguf llm models with hidden malware on hugging face reached 2400 victims",
+      "date": "2026-11-29"
+    },
+    "https://theverge.com/tech/1045337/samsung-recompose-ai-camera": {
+      "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
+      "norm_title": "samsung is testing a feature that changes the angle of photos you ve already taken",
+      "date": "2026-11-29"
+    },
+    "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors": {
+      "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+      "norm_title": "openai s new countersuit accuses apple of unlawfully pressuring vendors",
+      "date": "2026-11-29"
+    },
+    "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security": {
+      "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+      "norm_title": "sakana ai s ceo says its homegrown models are about more than japan s national security",
+      "date": "2026-11-29"
+    },
+    "https://producthunt.com/products/stacktrace": {
+      "title": "Stacktrace",
+      "norm_title": "stacktrace",
+      "date": "2026-11-29"
     }
   },
   "topics": [
@@ -301,6 +326,26 @@
     {
       "title": "Teknoloji Dünyasında Yükselen Ses: 'Yapay Zekadan Korkuyorum'",
       "date": "2026-11-28"
+    },
+    {
+      "title": "Hugging Face'teki Gizli Zararlı Modeller",
+      "date": "2026-11-29"
+    },
+    {
+      "title": "Samsung'dan Fotoğraf Açısını Değiştiren Özellik",
+      "date": "2026-11-29"
+    },
+    {
+      "title": "OpenAI ve Apple Arasında Yeni Karşı Dava",
+      "date": "2026-11-29"
+    },
+    {
+      "title": "Sakana AI'dan Yerli Yapay Zeka Modelleri",
+      "date": "2026-11-29"
+    },
+    {
+      "title": "Yapay Zeka Ajanları İçin Stacktrace",
+      "date": "2026-11-29"
     }
   ]
 }

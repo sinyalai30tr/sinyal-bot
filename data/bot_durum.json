@@ -1,6 +1,6 @@
 {
   "sahip": 6303967526,
-  "offset": 203154958,
+  "offset": 203154959,
   "bekleyen": {},
   "gecmis": [
     {
@@ -38,10 +38,19 @@
         "instagram": true
       },
       "zaman": "2026-11-28T07:31:06"
+    },
+    {
+      "id": "2026-11-29_01_hugging-face-teki-gizli-zararli-modeller_tr",
+      "karar": "onay",
+      "sonuc": {
+        "youtube": true,
+        "instagram": true
+      },
+      "zaman": "2026-11-29T06:30:43"
     }
   ],
   "ses_isleri": [],
-  "yeni_video_istendi": true,
-  "tekrar_deneme": 1,
+  "yeni_video_istendi": false,
+  "tekrar_deneme": 0,
   "bot_id": "9294411275"
 }
