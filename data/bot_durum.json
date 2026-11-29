@@ -41,7 +41,7 @@
     }
   ],
   "ses_isleri": [],
-  "yeni_video_istendi": false,
-  "tekrar_deneme": 0,
+  "yeni_video_istendi": true,
+  "tekrar_deneme": 1,
   "bot_id": "9294411275"
 }
