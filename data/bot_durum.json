@@ -1,7 +1,62 @@
 {
   "sahip": 6303967526,
-  "offset": 203154959,
-  "bekleyen": {},
+  "offset": 203154963,
+  "bekleyen": {
+    "d8a87fb1": {
+      "id": "2026-11-29_01_google-hesabi-gemini-yuzunden-mi-kapatil_tr",
+      "kanal": "sinyal",
+      "dil": "tr",
+      "video": "2026-11-29_01_google-hesabi-gemini-yuzunden-mi-kapatil_tr.mp4",
+      "kapak": "video.jpg",
+      "olusturma": "2026-11-29T19:08:41",
+      "durum": "onay_bekliyor",
+      "baslik": "Google Hesabı Gemini Yüzünden mi Kapatıldı?",
+      "youtube_baslik": "Google Hesabı Banlandı #Shorts",
+      "aciklama": "Gemini kullanımı sonrası Google hesaplarının kapatılması tartışma yarattı.\n\n#yapayzeka #teknoloji #Google #Gemini #Shorts #gundem",
+      "senaryo": "Gemini yüzünden tüm Google hesabınız kapanabilir mi? Son günlerde kullanıcılar, yapay zeka aracını kullandıktan sonra hesaplarının askıya alındığını söylüyor. Peki tüm dijital hayatınız bir yapay zeka hatasına mı bağlı? Sizce bu durumun çözümü ne olmalı? Yorumlarda buluşalım, takip etmeyi unutmayın.",
+      "kaynaklar": [
+        {
+          "baslik": "Google account banned due to Gemini usage?",
+          "url": "https://twitter.com/complex_maths/status/2126864616538165581",
+          "kaynak": "Hacker News",
+          "tartisma": "https://news.ycombinator.com/item?id=50687973"
+        }
+      ],
+      "dogrulanacaklar": [
+        "Hesap kapanmalarının kesin nedeni resmi olarak açıklandı mı?"
+      ],
+      "ses": "erkek",
+      "tts_motoru": "edge-tts",
+      "sure_sn": 23.3,
+      "paylasim_sonuclari": {},
+      "sahneler": [
+        {
+          "tip": "hook",
+          "ekran": "Google Hesabınız Askıya Alındı!",
+          "seslendirme": "Gemini yüzünden tüm Google hesabınız kapanabilir mi?"
+        },
+        {
+          "tip": "bilgi",
+          "ekran": "Gemini Kullanımı Sonrası Ban",
+          "seslendirme": "Son günlerde kullanıcılar, yapay zeka aracını kullandıktan sonra hesaplarının askıya alındığını söylüyor."
+        },
+        {
+          "tip": "soru",
+          "ekran": "Verileriniz Ne Olacak?",
+          "seslendirme": "Peki tüm dijital hayatınız bir yapay zeka hatasına mı bağlı?"
+        },
+        {
+          "tip": "kapanis",
+          "ekran": "Siz de Korkuyor musunuz?",
+          "seslendirme": "Sizce bu durumun çözümü ne olmalı? Yorumlarda buluşalım, takip etmeyi unutmayın."
+        }
+      ],
+      "kategori": "Tartışma",
+      "kaynak_notu": "Kaynak: Hacker News",
+      "file_id": "BAACAgQAAxkDAAMeawx4O7xuZm0SF6_VgCBwbNMn9DMAAhciAAKoTWhQELjKFp12S2s9BA",
+      "message_id": 30
+    }
+  },
   "gecmis": [
     {
       "id": "2026-11-27_01_nvidia-dort-ulkeye-sevkiyati-durdurdu_tr",
@@ -47,10 +102,22 @@
         "instagram": true
       },
       "zaman": "2026-11-29T06:30:43"
+    },
+    {
+      "id": "2026-11-29_01_oblivion-battery-2-sezon-tarihi_tr",
+      "karar": "onay",
+      "sonuc": {
+        "youtube": true,
+        "instagram": true
+      },
+      "zaman": "2026-11-29T19:14:27"
     }
   ],
   "ses_isleri": [],
-  "yeni_video_istendi": false,
-  "tekrar_deneme": 0,
+  "yeni_video_istendi": [],
+  "tekrar_deneme": {
+    "sinyal": 0,
+    "manga": 0
+  },
   "bot_id": "9294411275"
 }

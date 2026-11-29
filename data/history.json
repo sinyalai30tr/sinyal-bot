@@ -204,6 +204,31 @@
       "title": "Stacktrace",
       "norm_title": "stacktrace",
       "date": "2026-11-29"
+    },
+    "https://twitter.com/complex_maths/status/2126864616538165581": {
+      "title": "Google account banned due to Gemini usage?",
+      "norm_title": "google account banned due to gemini usage",
+      "date": "2026-11-29"
+    },
+    "https://github.com/google-antigravity/antigravity-cli/issues/1890": {
+      "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+      "norm_title": "google antigravity acp using custom agent consumes 4x quota per token",
+      "date": "2026-11-29"
+    },
+    "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down": {
+      "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+      "norm_title": "rocket an indian rival to lovable and replit is shutting down",
+      "date": "2026-11-29"
+    },
+    "https://producthunt.com/products/skillland": {
+      "title": "Skillland",
+      "norm_title": "skillland",
+      "date": "2026-11-29"
+    },
+    "https://chosun.com/english/industry-en/2026/11/27/C4UJBF7FORHGNAJTE4G27BS7JQ": {
+      "title": "Character.ai Bankruptcy Auctions 21M Users' Private Conversations",
+      "norm_title": "character ai bankruptcy auctions 21m users private conversations",
+      "date": "2026-11-29"
     }
   },
   "topics": [
@@ -345,6 +370,26 @@
     },
     {
       "title": "Yapay Zeka Ajanları İçin Stacktrace",
+      "date": "2026-11-29"
+    },
+    {
+      "title": "Google Hesabı Gemini Yüzünden mi Kapatıldı?",
+      "date": "2026-11-29"
+    },
+    {
+      "title": "Google Antigravity ACP Çok Fazla Kota Tüketiyor",
+      "date": "2026-11-29"
+    },
+    {
+      "title": "Yapay Zeka Girişimi Rocket Kapatılıyor",
+      "date": "2026-11-29"
+    },
+    {
+      "title": "Skillland ile Yüklemeden Önce Ajan Yeteneklerini Test Edin",
+      "date": "2026-11-29"
+    },
+    {
+      "title": "Character.ai Milyonlarca Sohbeti Satışa Çıkarıyor",
       "date": "2026-11-29"
     }
   ]
