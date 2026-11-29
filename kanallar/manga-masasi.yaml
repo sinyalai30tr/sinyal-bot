@@ -27,7 +27,7 @@ video:
   konu_sayisi: 1
   hedef_sure_sn: 30
   diller: [tr]
-  kanal_adi: "@mangamasasi" # Videonun köşesinde logonun yanında görünür
+  kanal_adi: "@mangamasasi30" # Videonun köşesinde logonun yanında görünür
   muzik_sesi: 0.22
   kodlama_hizi: veryfast
 
