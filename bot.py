@@ -1,4 +1,7 @@
-"""Sinyal Telegram botu: videoları telefona gönderir, onay/red ve komutları işler.
+"""Sinyal + Manga Masası Telegram botu: videoları telefona gönderir, onay/red ve komutları işler.
+
+Birden fazla kanalı yönetir. Her kanalın ayar dosyası CHANNEL_FILES listesindedir
+(Sinyal: config.yaml, Manga Masası: kanallar/manga-masasi.yaml). Sabah her kanal için bir video gelir.
 
 Bulutta (GitHub Actions) iki şekilde çalışır:
     python bot.py gunluk    ->  günün videosunu üretir ve Telegram'a gönderir
@@ -6,7 +9,9 @@ Bulutta (GitHub Actions) iki şekilde çalışır:
 
 Telegram'dan kullanılabilecek komutlar:
     /start               ->  botu sahiplen (ilk yazan kişi sahip olur, sonra kilitlenir)
-    yeni video / /video  ->  hemen yeni video hazırla
+    yeni video / /video  ->  hangi kanal için olduğunu sorar, sonra hemen hazırlar
+    manga video          ->  doğrudan Manga Masası videosu
+    sinyal video         ->  doğrudan Sinyal videosu
     /durum               ->  onay bekleyen videoları listele
     (videoya yanıt yaz)  ->  o videonun açıklama metnini değiştir
     (sesli mesaj yanıtı) ->  videoyu senin sesinle yeniden hazırla
@@ -38,13 +43,54 @@ JOB_BUDGET_MIN = 40      # GitHub işinin toplam süre sınırı 45 dk; güvenli
 JOB_START_FILE = Path(tempfile.gettempdir()) / "sinyal_is_baslangic"
 MAX_RETRY = 3            # Yapay zekâ yoğunsa kaç kez otomatik tekrar denensin
 OFFER_OWN_VOICE = False  # True yapılırsa her videonun altında "kendi sesinle oku" mesajı gönderilir
-VIDEO_WORDS = ("yeni video", "/video", "video yap", "video üret", "video uret")
+VIDEO_WORDS = ("yeni video", "/video", "video yap", "video üret", "video uret", "manga video", "sinyal video")
+CHANNEL_FILES = ["config.yaml", "kanallar/manga-masasi.yaml"]   # Yönetilen kanallar (sırayla)
+ALTERNATE_DAYS = True   # Sabah videosu gün aşırı kanal değiştirir. False = her sabah tüm kanallar
 HELP = ("Komutlar:\n"
-        "• <b>yeni video</b> → hemen yeni video hazırlarım (~10 dk)\n"
+        "• <b>yeni video</b> → hangi kanal için olduğunu sorarım, sonra hazırlarım (~10 dk)\n"
+        "• <b>manga video</b> / <b>sinyal video</b> → doğrudan o kanal için video\n"
         "• <b>/durum</b> → onay bekleyen videolar\n"
         "• Bir videoya <b>yanıt</b> olarak yazarsan, o videonun açıklamasını değiştiririm\n"
         "• Bir videoya <b>sesli mesajla</b> yanıt verirsen, videoyu senin sesinle yeniden hazırlarım\n"
-        "• Her sabah 08:00'de günün videosu otomatik gelir")
+        "• Her sabah 08:00'de günün videosu gelir (bir gün Sinyal, ertesi gün Manga Masası)")
+
+
+# ---------------- Kanallar ----------------
+def channels() -> dict[str, dict]:
+    """Kanal kodu -> {ad, config, profil, videos}. Sırası CHANNEL_FILES ile aynıdır."""
+    out: dict[str, dict] = {}
+    for f in CHANNEL_FILES:
+        if not (ROOT / f).exists():
+            continue
+        cfg = load_config(str(ROOT / f))
+        k = cfg.get("kanal") or {}
+        kod = k.get("kod") or "sinyal"
+        out[kod] = {"kod": kod, "ad": k.get("ad") or kod, "config": f,
+                    "profil": (k.get("upload_post_profil") or "").strip(),
+                    "videos": resolve_path(cfg["genel"].get("cikti_klasoru", "outputs")) / "videolar"}
+    return out
+
+
+def channel_name(kod: str | None) -> str:
+    return channels().get(kod or "sinyal", {}).get("ad", kod or "Sinyal")
+
+
+def requested(state: dict) -> list[str]:
+    """Video istenen kanallar (eski sürümdeki True/False değerini de anlar)."""
+    v = state.get("yeni_video_istendi")
+    if v is True:
+        return ["sinyal"]
+    return [k for k in v if isinstance(k, str)] if isinstance(v, list) else []
+
+
+def request_video(state: dict, kods: list[str]) -> None:
+    cur = requested(state)
+    state["yeni_video_istendi"] = cur + [k for k in kods if k not in cur]
+
+
+def channel_buttons() -> dict:
+    row = [{"text": f"🎬 {c['ad']}", "callback_data": f"vid:{k}"} for k, c in channels().items()]
+    return {"inline_keyboard": [row, [{"text": "🎬🎬 İkisi de", "callback_data": "vid:hepsi"}]]}
 
 
 # ---------------- Durum dosyası ----------------
@@ -58,8 +104,9 @@ def load_state() -> dict:
     s.setdefault("bekleyen", {})   # kısa_kod -> video bilgisi
     s.setdefault("gecmis", [])     # son kararlar (en fazla 50)
     s.setdefault("ses_isleri", [])  # kendi sesinle yeniden üretilecek videolar
-    s.setdefault("yeni_video_istendi", False)
-    s.setdefault("tekrar_deneme", 0)    # Yapay zekâ yoğunken yapılan otomatik deneme sayısı
+    s["yeni_video_istendi"] = requested(s)  # Video istenen kanallar listesi
+    if not isinstance(s.get("tekrar_deneme"), dict):
+        s["tekrar_deneme"] = {}         # Kanal başına: yapay zekâ yoğunken yapılan otomatik deneme sayısı
     return s
 
 
@@ -79,7 +126,8 @@ def set_output(name: str, value: str) -> None:
 
 # ---------------- Mesaj biçimleri ----------------
 def caption_for(meta: dict) -> str:
-    lines = [f"🎬 <b>{escape(meta.get('baslik', ''))}</b>",
+    lines = [f"📺 <b>{escape(channel_name(meta.get('kanal')))}</b>",
+             f"🎬 <b>{escape(meta.get('baslik', ''))}</b>",
              f"⏱ {meta.get('sure_sn', 0)} sn · 🔊 {escape(meta.get('ses', ''))} ses", "",
              f"📝 <b>Açıklama</b>\n{escape(meta.get('aciklama', ''))[:450]}"]
     checks = meta.get("dogrulanacaklar") or []
@@ -122,58 +170,75 @@ def active_platforms(acc: dict) -> list[str]:
 
 
 # ---------------- Görevler ----------------
-def videos_dir() -> Path:
-    return resolve_path(load_config()["genel"].get("cikti_klasoru", "outputs")) / "videolar"
+def videos_dir(kod: str | None = None) -> Path:
+    ch = channels().get(kod or "sinyal")
+    return ch["videos"] if ch else resolve_path(load_config()["genel"].get("cikti_klasoru", "outputs")) / "videolar"
 
 
-def cmd_gunluk(tg: Telegram, state: dict, skip_generate: bool = False) -> None:
-    """Video üretir ve henüz gönderilmemiş, onay bekleyen videoları Telegram'a yollar."""
+def cmd_gunluk(tg: Telegram, state: dict, skip_generate: bool = False, only_requested: bool = False) -> None:
+    """Kanallar için video üretir ve henüz gönderilmemiş, onay bekleyen videoları Telegram'a yollar.
+    Sabah/elle çalıştırmada tüm kanallar; Telegram'dan istendiğinde sadece istenen kanallar."""
     chat = state.get("sahip")
     if not chat:
         print("Bot sahibi yok: önce Telegram'da bota /start yaz.")
         return
     process_voice_jobs(tg, state)
-    # "Telegram kontrol" iş akışından çağrıldıysa sadece istenmişse yeni video üret
+    chs = channels()
     from_control = os.getenv("GITHUB_WORKFLOW", "") == "Telegram kontrol"
-    if from_control and not state.get("yeni_video_istendi"):
-        return
-    state["yeni_video_istendi"] = False
-    sent_ids = {v["id"] for v in state["bekleyen"].values()} | {g.get("id") for g in state["gecmis"]}
-    log_tail = ""
-    if not skip_generate:
-        print("Günlük üretim başlıyor...")
-        proc = subprocess.run([sys.executable, "run_daily.py", "--acma"], cwd=ROOT,
-                              capture_output=True, text=True, encoding="utf-8", errors="replace")
-        print(proc.stdout[-6000:])
-        print(proc.stderr[-3000:], file=sys.stderr)
-        log_tail = (proc.stdout + proc.stderr)[-600:]
-        if proc.returncode == 2:  # run_daily: yapay zekâ cevap vermedi (genelde "yoğunluk")
-            state["tekrar_deneme"] = state.get("tekrar_deneme", 0) + 1
-            if state["tekrar_deneme"] <= MAX_RETRY:
-                state["yeni_video_istendi"] = True  # Kontrol iş akışı ~10 dk sonra tekrar dener
-                tg.send_message(chat, f"⏳ Google'ın ücretsiz yapay zekâsı şu an çok yoğun. "
-                                      f"10 dakika sonra kendim tekrar deneyeceğim ({state['tekrar_deneme']}/{MAX_RETRY}). "
-                                      "Senin bir şey yapmana gerek yok.")
-            else:
-                state["tekrar_deneme"] = 0
-                tg.send_message(chat, "⚠️ Yapay zekâ birkaç denemede de cevap vermedi. Daha sonra "
-                                      "<b>yeni video</b> yazarak tekrar isteyebilirsin.")
+    req = requested(state)
+    if from_control or only_requested:
+        targets = [k for k in req if k in chs]
+        if not targets:
             return
-        state["tekrar_deneme"] = 0
+    elif ALTERNATE_DAYS and os.getenv("GITHUB_EVENT_NAME") == "schedule" and len(chs) > 1:
+        # Sabah otomatik çalışmada gün aşırı: bir gün Sinyal, ertesi gün Manga Masası (ücretsiz kota için)
+        kods = list(chs)
+        targets = [kods[datetime.now().date().toordinal() % len(kods)]]
+    else:
+        targets = list(chs)  # Elle "Run workflow": tüm kanallar
+    state["yeni_video_istendi"] = [k for k in req if k not in targets]
+    retries = state["tekrar_deneme"]
+    sent_ids = {v["id"] for v in state["bekleyen"].values()} | {g.get("id") for g in state["gecmis"]}
 
-    new = []
-    vdir = videos_dir()
-    for mp in sorted(vdir.glob("*.json")) if vdir.exists() else []:
-        meta = json.loads(mp.read_text(encoding="utf-8"))
-        if meta.get("durum") == "onay_bekliyor" and meta["id"] not in sent_ids and (vdir / meta["video"]).exists():
-            new.append(meta)
+    for kod in targets:
+        ch = chs[kod]
+        log_tail = ""
+        if not skip_generate:
+            print(f"\n===== {ch['ad']}: üretim başlıyor =====")
+            proc = subprocess.run([sys.executable, "run_daily.py", "--acma", "--config", ch["config"]], cwd=ROOT,
+                                  capture_output=True, text=True, encoding="utf-8", errors="replace")
+            print(proc.stdout[-6000:])
+            print(proc.stderr[-3000:], file=sys.stderr)
+            log_tail = (proc.stdout + proc.stderr)[-600:]
+            if proc.returncode == 2:  # run_daily: yapay zekâ cevap vermedi (genelde "yoğunluk")
+                retries[kod] = retries.get(kod, 0) + 1
+                if retries[kod] <= MAX_RETRY:
+                    request_video(state, [kod])  # Kontrol iş akışı ~10 dk sonra tekrar dener
+                    tg.send_message(chat, f"⏳ <b>{escape(ch['ad'])}</b>: Google'ın ücretsiz yapay zekâsı şu an çok yoğun. "
+                                          f"10 dakika sonra kendim tekrar deneyeceğim ({retries[kod]}/{MAX_RETRY}). "
+                                          "Senin bir şey yapmana gerek yok.")
+                else:
+                    retries[kod] = 0
+                    tg.send_message(chat, f"⚠️ <b>{escape(ch['ad'])}</b>: Yapay zekâ birkaç denemede de cevap vermedi. "
+                                          "Daha sonra <b>yeni video</b> yazarak tekrar isteyebilirsin.")
+                continue
+            retries[kod] = 0
 
-    if not new:
-        tg.send_message(chat, "⚠️ Bugün yeni video üretilemedi.\n\n<code>" + escape(log_tail[-500:] or "Yeni haber bulunamadı.") + "</code>")
-        return
-    for meta in new:
-        code = send_for_approval(tg, chat, state, meta, vdir / meta["video"])
-        print(f"Gönderildi: {meta['baslik']} ({code})")
+        new = []
+        vdir = ch["videos"]
+        for mp in sorted(vdir.glob("*.json")) if vdir.exists() else []:
+            meta = json.loads(mp.read_text(encoding="utf-8"))
+            if meta.get("durum") == "onay_bekliyor" and meta["id"] not in sent_ids and (vdir / meta["video"]).exists():
+                meta.setdefault("kanal", kod)
+                new.append(meta)
+        if not new:
+            tg.send_message(chat, f"⚠️ <b>{escape(ch['ad'])}</b>: bugün yeni video üretilemedi.\n\n<code>"
+                            + escape(log_tail[-500:] or "Yeni haber bulunamadı.") + "</code>")
+            continue
+        for meta in new:
+            code = send_for_approval(tg, chat, state, meta, vdir / meta["video"])
+            sent_ids.add(meta["id"])
+            print(f"Gönderildi: [{ch['ad']}] {meta['baslik']} ({code})")
 
 
 def process_voice_jobs(tg: Telegram, state: dict) -> None:
@@ -182,7 +247,6 @@ def process_voice_jobs(tg: Telegram, state: dict) -> None:
     if not jobs:
         return
     from trendbot.video.maker import remake_with_voice
-    cfg = load_config()
     acc = load_accounts()
     if not cfg.get("video", {}).get("kanal_adi"):
         cfg.setdefault("video", {})["kanal_adi"] = acc.get("kanal_adi", "")
@@ -191,10 +255,14 @@ def process_voice_jobs(tg: Telegram, state: dict) -> None:
         old = state["bekleyen"].get(job["code"])
         if not old:
             continue
+        kod = old.get("kanal", "sinyal")
+        ch = channels().get(kod, {})
+        cfg = load_config(str(ROOT / ch["config"])) if ch else load_config()
         try:
             with tempfile.TemporaryDirectory() as tmp:
                 voice = tg.download(job["file_id"], Path(tmp) / "ses.ogg")
-                new = remake_with_voice(old, voice, videos_dir(), cfg)
+                new = remake_with_voice(old, voice, videos_dir(kod), cfg)
+            new["kanal"] = kod
             new["metin_mesaj_id"] = old.get("metin_mesaj_id")
             # Eski videonun butonlarını kaldır, yerine yenisini gönder
             try:
@@ -202,7 +270,7 @@ def process_voice_jobs(tg: Telegram, state: dict) -> None:
             except TelegramError:
                 pass
             state["bekleyen"].pop(job["code"], None)
-            send_for_approval(tg, chat, state, new, videos_dir() / new["video"])
+            send_for_approval(tg, chat, state, new, videos_dir(kod) / new["video"])
             tg.send_message(chat, "☝️ Videonun <b>senin sesinle</b> hali hazır. Beğendiysen onayla. "
                                   "Tekrar okumak istersen yeni videoya yine sesli mesajla yanıt ver.")
         except Exception as e:  # noqa: BLE001
@@ -228,23 +296,54 @@ def handle_decision(tg: Telegram, state: dict, cb: dict) -> None:
 
     tg.answer_callback(cb["id"], "Paylaşılıyor...")
     acc = load_accounts()
+    ch = channels().get(meta.get("kanal", "sinyal"), {})
+    if ch.get("profil"):  # Her kanalın hesapları Upload-Post'ta ayrı bir profilde
+        acc["upload_post"]["kullanici"] = ch["profil"]
+    kanal_ad = ch.get("ad", "Sinyal")
     platforms = active_platforms(acc)
     if not platforms:
         tg.send_message(chat, "⚠️ Bağlı platform yok. GitHub'daki gizli bilgileri (UPLOAD_POST_API_KEY, UPLOAD_POST_USER) kontrol et.")
         state["bekleyen"][code] = meta  # Kaybolmasın
         return
     print(f"  -> Paylaşılıyor: {meta['baslik']} -> {', '.join(platforms)}")
-    tg.send_message(chat, f"📤 Paylaşılıyor: <b>{escape(meta['baslik'])}</b> ({', '.join(platforms)}). Birkaç dakika sürebilir...")
+    tg.send_message(chat, f"📤 Paylaşılıyor ({escape(kanal_ad)}): <b>{escape(meta['baslik'])}</b> "
+                          f"({', '.join(platforms)}). Birkaç dakika sürebilir...")
     with tempfile.TemporaryDirectory() as tmp:
         video = tg.download(meta["file_id"], Path(tmp) / "video.mp4")
+        meta = dict(meta, kapak="")
+        try:  # Kapak: hook sahnesinden kare (kanal sayfasında "Takip et" yerine başlık görünsün)
+            from trendbot.video.ffmpeg import ffmpeg_exe, make_cover
+            try:
+                ffmpeg_exe()
+            except RuntimeError:  # Hafif kurulumda ffmpeg yoksa küçük paketi kur
+                subprocess.run([sys.executable, "-m", "pip", "install", "-q", "imageio-ffmpeg"], timeout=180)
+            cover = make_cover(video)
+            if cover:
+                meta["kapak"] = cover.name
+        except Exception as e:  # noqa: BLE001 - kapak olmadan da paylaşılır
+            print(f"  Kapak çıkarılamadı: {e}")
         results = publish_all(video, meta, platforms, acc)
     print(f"  -> Sonuç: {results}")
-    lines = [f"📤 <b>{escape(meta['baslik'])}</b>"]
+    lines = [f"📤 <b>{escape(kanal_ad)}</b> · <b>{escape(meta['baslik'])}</b>"]
     for p, r in results.items():
         icon = "✅" if r.get("ok") else "⚠️"
         link = f' — <a href="{escape(r["url"])}">aç</a>' if r.get("url") else ""
         lines.append(f"{icon} {PLATFORMS[p]['ad']}: {escape(r.get('mesaj', ''))}{link}")
+    if not any(r.get("ok") for r in results.values()):
+        # Hiçbir yere gidemediyse video kaybolmasın: tekrar onaylanabilsin
+        state["bekleyen"][code] = meta
+        try:
+            tg.edit_markup(chat, meta["message_id"], buttons(code))
+        except TelegramError:
+            pass
+        text = " ".join(str(r.get("mesaj", "")) for r in results.values()).lower()
+        if ch.get("profil") and ("profile" in text or "profil" in text):
+            lines.append(f"\n💡 Upload-Post'ta <b>{escape(ch['profil'])}</b> adlı profil yok ya da {escape(kanal_ad)} "
+                         "hesapları o profile bağlı değil gibi görünüyor.")
+        lines.append("\n🔁 Sorunu düzelttikten sonra videonun altındaki <b>Onayla</b>'ya tekrar basabilirsin.")
     tg.send_message(chat, "\n".join(lines), reply_to=meta.get("message_id"))
+    if not any(r.get("ok") for r in results.values()):
+        return
     state["gecmis"].append({"id": meta["id"], "karar": "onay", "sonuc": {p: r.get("ok") for p, r in results.items()},
                             "zaman": datetime.now().isoformat(timespec="seconds")})
 
@@ -268,11 +367,27 @@ def cmd_kontrol(tg: Telegram, state: dict, wait: int = 0) -> bool:
         # İlk /start yazan sahip olur; sonra bot sadece ona cevap verir
         if not state.get("sahip") and msg and text.startswith("/start"):
             state["sahip"] = sender
-            tg.send_message(sender, "👋 Merhaba! Ben Sinyal'in video asistanıyım. Bot artık sadece sana cevap verecek.\n\n" + HELP)
+            tg.send_message(sender, "👋 Merhaba! Ben Sinyal ve Manga Masası'nın video asistanıyım. Bot artık sadece sana cevap verecek.\n\n" + HELP)
             continue
         if str(sender) != str(state.get("sahip")):
             continue  # Yabancılardan gelenleri yok say
 
+        if cb and str(cb.get("data", "")).startswith("vid:"):
+            kod = cb["data"].split(":", 1)[1]
+            chs = channels()
+            kods = list(chs) if kod == "hepsi" else [kod] if kod in chs else []
+            tg.answer_callback(cb["id"], "Tamam!")
+            try:
+                tg.edit_markup(sender, cb["message"]["message_id"])
+            except TelegramError:
+                pass
+            if kods:
+                request_video(state, kods)
+                want_video = True
+                names = " ve ".join(chs[k]["ad"] for k in kods)
+                tg.send_message(sender, f"🎬 Tamam, <b>{escape(names)}</b> için video hazırlıyorum. "
+                                        "Yaklaşık 10 dakika içinde burada olacak.")
+            continue
         if cb:
             print(f"  Buton: {cb.get('data')}")
             try:
@@ -299,12 +414,22 @@ def cmd_kontrol(tg: Telegram, state: dict, wait: int = 0) -> bool:
             state["bekleyen"][target]["aciklama"] = text
             tg.send_message(sender, "✏️ Açıklama güncellendi. Onaylarsan bu metinle paylaşılacak.", reply_to=reply_to)
         elif any(w in low for w in VIDEO_WORDS):
-            want_video = True
-            state["yeni_video_istendi"] = True
-            tg.send_message(sender, "🎬 Tamam, yeni video hazırlıyorum. Yaklaşık 10 dakika içinde burada olacak.")
+            chs = channels()
+            kods = [k for k in chs if k in low or chs[k]["ad"].lower() in low]
+            if not kods and len(chs) == 1:
+                kods = list(chs)
+            if kods:
+                request_video(state, kods)
+                want_video = True
+                names = " ve ".join(chs[k]["ad"] for k in kods)
+                tg.send_message(sender, f"🎬 Tamam, <b>{escape(names)}</b> için video hazırlıyorum. "
+                                        "Yaklaşık 10 dakika içinde burada olacak.")
+            else:
+                tg.send_message(sender, "🎬 Hangi kanal için video hazırlayayım?", reply_markup=channel_buttons())
         elif low.startswith("/durum"):
             if state["bekleyen"]:
-                tg.send_message(sender, "⏳ Onay bekleyenler:\n" + "\n".join(f"• {escape(m['baslik'])}" for m in state["bekleyen"].values()))
+                tg.send_message(sender, "⏳ Onay bekleyenler:\n" + "\n".join(
+                    f"• [{escape(channel_name(m.get('kanal')))}] {escape(m['baslik'])}" for m in state["bekleyen"].values()))
             else:
                 tg.send_message(sender, "Onay bekleyen video yok.")
         elif low.startswith("/start"):
@@ -316,7 +441,7 @@ def cmd_kontrol(tg: Telegram, state: dict, wait: int = 0) -> bool:
         elif text:
             tg.send_message(sender, "Bunu anlayamadım 🙂\n\n" + HELP)
     # Önceki denemede yapay zekâ yoğunsa bekleyen otomatik tekrar
-    return want_video or bool(state.get("yeni_video_istendi"))
+    return want_video or bool(requested(state))
 
 
 def listen(tg: Telegram, state: dict, minutes: int = LISTEN_MINUTES) -> bool:
@@ -364,7 +489,7 @@ def main() -> int:
             cmd_gunluk(tg, state, skip_generate="--uretme" in sys.argv)
             # Video gönderildiyse kapanmadan onayını bekle (butona bastığın anda paylaşılır)
             if os.getenv("GITHUB_ACTIONS") and state["bekleyen"] and listen(tg, state):
-                cmd_gunluk(tg, state)  # Beklerken "yeni video" istendiyse hemen hazırla
+                cmd_gunluk(tg, state, only_requested=True)  # Beklerken "yeni video" istendiyse hemen hazırla
         elif mode == "kontrol":
             want = cmd_kontrol(tg, state)
             if not want and os.getenv("GITHUB_ACTIONS") and state["bekleyen"]:

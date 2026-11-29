@@ -29,7 +29,7 @@ from datetime import datetime, timedelta, timezone
 from trendbot.config import load_config, resolve_path
 from trendbot.history import History
 from trendbot.llm import LLMError, complete, extract_json, model_label
-from trendbot.prompts import SYSTEM_PROMPT, build_user_prompt
+from trendbot.prompts import build_user_prompt, system_prompt_for
 from trendbot.ranking import compile_keywords, dedupe, filter_ai, pick_candidates, score_items
 from trendbot.sources import collect_all
 from trendbot import html_writer, writer
@@ -84,7 +84,7 @@ def main() -> int:
     candidates = pick_candidates(ranked, int(g.get("llm_aday_sayisi", 40)), int(g.get("kaynak_basina_max", 8)))
     stats = {"toplam": len(raw), "ai_ilgili_tekil": len(items), "yeni": len(fresh),
              "model": model_label(cfg["llm"])}
-    print(f"  {len(raw)} öğe -> {len(items)} AI ile ilgili tekil -> {len(fresh)} yeni -> {len(candidates)} aday")
+    print(f"  {len(raw)} öğe -> {len(items)} konuyla ilgili tekil -> {len(fresh)} yeni -> {len(candidates)} aday")
     if not candidates:
         print("Yeni aday yok (hepsi daha önce işlenmiş olabilir). --saat değerini artırmayı dene.")
         return 1
@@ -102,7 +102,7 @@ def main() -> int:
     print(f"\n[3/4] Yapay zekâ en iyi {n_topics} konuyu seçiyor ve senaryoları yazıyor...")
     recent = history.recent_topics(int(g.get("son_konular_gun", 7)))
     try:
-        reply = complete(SYSTEM_PROMPT.format(n=n_topics),
+        reply = complete(system_prompt_for(cfg).format(n=n_topics),
                          build_user_prompt(candidates, recent, n_topics), cfg["llm"])
         topics = extract_json(reply).get("konular", [])
         if not topics:

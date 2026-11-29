@@ -1,0 +1,138 @@
+# =====================================================================
+#  Manga Masası - Ayarlar (ikinci kanal)
+#  Sinyal'in ayarları config.yaml'da. Bu dosya sadece Manga Masası içindir.
+# =====================================================================
+
+kanal:
+  kod: manga
+  ad: Manga Masası
+  icerik: anime             # Anime/manga gündemi talimatı (trendbot/prompts.py)
+  tema: manga               # Kırmızı-siyah manga teması + balon logo
+  upload_post_profil: manga # Upload-Post'ta bu kanalın hesaplarının bağlı olduğu profilin adı
+
+genel:
+  saat_araligi: 48          # Anime haberleri daha seyrek: son 2 gün
+  konu_sayisi: 3
+  llm_aday_sayisi: 40
+  kaynak_basina_max: 10
+  gecmis_saklama_gun: 45
+  son_konular_gun: 10
+  cikti_klasoru: outputs/manga
+  html_otomatik_ac: false
+  gecmis_dosyasi: data/manga/history.json
+  user_agent: "MangaMasasi/1.0 (kisisel icerik arastirma araci)"
+
+video:
+  aktif: true
+  konu_sayisi: 1
+  hedef_sure_sn: 30
+  diller: [tr]
+  kanal_adi: "@mangamasasi" # Videonun köşesinde logonun yanında görünür
+  muzik_sesi: 0.22
+  kodlama_hizi: veryfast
+
+tts:
+  motor: edge
+  hiz: "+10%"
+  piper_model: ""
+  piper_model_en: ""
+  piper_length_scale: 0.95
+
+studyo:
+  port: 8766
+
+llm:
+  saglayici: otomatik
+  gemini_model: gemini-flash-latest
+  gemini_yedek_modeller: [gemini-flash-lite-latest]
+  model: claude-sonnet-5-5
+  base_url: ""
+  max_tokens: 10000
+  sicaklik: 0.7
+  openai_ek_parametreler: {}
+
+# Genel kaynaklarda (Google Haberler gibi) haberin anime/manga ile ilgili sayılması için
+# başlık/özette bu kelimelerden biri geçmeli.
+anahtar_kelimeler:
+  - anime
+  - manga
+  - manhwa
+  - webtoon
+  - Crunchyroll
+  - Shonen Jump
+  - Jump
+  - One Piece
+  - Jujutsu Kaisen
+  - Demon Slayer
+  - Kimetsu
+  - Chainsaw Man
+  - Solo Leveling
+  - Frieren
+  - Naruto
+  - Boruto
+  - Dragon Ball
+  - Spy x Family
+  - Dandadan
+  - My Hero Academia
+  - Attack on Titan
+  - Ghibli
+  - Pokémon
+  - Pokemon
+  - Gundam
+  - Toei
+  - MAPPA
+  - Ufotable
+
+sinyal_kelimeleri:
+  - season
+  - sezon
+  - announced
+  - announces
+  - reveals
+  - trailer
+  - fragman
+  - teaser
+  - premiere
+  - release date
+  - film
+  - movie
+  - adaptation
+  - final
+  - record
+  - duyurdu
+  - yeni
+
+kaynaklar:
+  rss:
+    - ad: Anime News Network
+      url: https://www.animenewsnetwork.com/news/rss.xml?ann-edition=w
+      agirlik: 2.2
+    - ad: Crunchyroll News
+      url: https://cr-news-api-service.prd.crunchyrollsvc.com/v1/en-US/rss
+      agirlik: 2.2
+    - ad: MyAnimeList
+      url: https://myanimelist.net/rss/news.xml
+      agirlik: 2.0
+    - ad: Anime Corner
+      url: https://animecorner.me/feed/
+      agirlik: 1.8
+    - ad: Anime Herald
+      url: https://www.animeherald.com/feed/
+      agirlik: 1.5
+    - ad: Otaku USA
+      url: https://otakuusamagazine.com/feed/
+      agirlik: 1.4
+    # Yedek: Google Haberler (diğerleri erişilemezse de haber gelsin)
+    - ad: Google Haberler (anime)
+      url: https://news.google.com/rss/search?q=anime+OR+manga+when:2d&hl=en-US&gl=US&ceid=US:en
+      agirlik: 1.3
+      anahtar_kelime_sart: true
+    - ad: Google Haberler (Türkçe)
+      url: https://news.google.com/rss/search?q=anime+OR+manga+when:3d&hl=tr&gl=TR&ceid=TR:tr
+      agirlik: 1.3
+      anahtar_kelime_sart: true
+
+  hackernews:
+    aktif: false
+  reddit:
+    aktif: false

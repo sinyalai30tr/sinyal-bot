@@ -50,10 +50,26 @@ def publish(video: Path, meta: dict, platforms: list[str], acc: dict, log=print)
     if "x" in platforms:
         fields += [("x_title", short_caption)]
 
-    log(f"  Upload-Post'a gönderiliyor: {', '.join(platforms)}")
-    with open(video, "rb") as f:
-        r = requests.post(f"{BASE}/upload", headers=_headers(acc), data=fields,
-                          files={"video": (video.name, f, "video/mp4")}, timeout=600)
+    # Kapak resmi (hook sahnesinden kare): Instagram Reels kapağı + YouTube küçük resmi.
+    # YouTube özel küçük resim için kanalın telefonla doğrulanmış olması gerekir; olmazsa video yine yüklenir.
+    cover = video.parent / meta["kapak"] if meta.get("kapak") else None
+    if cover is not None and not cover.exists():
+        cover = None
+
+    log(f"  Upload-Post'a gönderiliyor: {', '.join(platforms)}" + (" (+kapak)" if cover else ""))
+    handles = [open(video, "rb")]
+    files = [("video", (video.name, handles[0], "video/mp4"))]
+    if cover:
+        for field, plats in (("cover_image", ("instagram",)), ("thumbnail", ("youtube",))):
+            if any(p in platforms for p in plats):
+                h = open(cover, "rb")
+                handles.append(h)
+                files.append((field, (cover.name, h, "image/jpeg")))
+    try:
+        r = requests.post(f"{BASE}/upload", headers=_headers(acc), data=fields, files=files, timeout=600)
+    finally:
+        for h in handles:
+            h.close()
     if r.status_code >= 400:
         raise RuntimeError(f"HTTP {r.status_code}: {r.text[:300]}")
     data = r.json()

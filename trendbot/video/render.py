@@ -31,6 +31,27 @@ ACCENTS = [(255, 77, 61), (255, 214, 10), (61, 220, 255), (150, 128, 255), (61, 
 HILITE = (255, 214, 10)
 BG_TOP, BG_BOT = (9, 11, 24), (40, 14, 58)
 INK = (14, 14, 20)
+PARTICLE = (110, 110, 170)
+THEME = "sinyal"
+
+# Kanal temaları: renkler + arka plan süsü. Kanalın config dosyasında kanal.tema ile seçilir.
+THEMES = {
+    "sinyal": {"accents": [(255, 77, 61), (255, 214, 10), (61, 220, 255), (150, 128, 255), (61, 255, 154)],
+               "hilite": (255, 214, 10), "bg": ((9, 11, 24), (40, 14, 58)), "particle": (110, 110, 170)},
+    "manga": {"accents": [(240, 46, 58), (255, 205, 40), (255, 128, 178), (92, 200, 255), (252, 248, 240)],
+              "hilite": (255, 205, 40), "bg": ((14, 8, 12), (66, 12, 26)), "particle": (235, 120, 160)},
+}
+
+
+def apply_theme(name: str) -> None:
+    """Kanalın renk temasını etkinleştirir (video üretiminden önce bir kez çağrılır)."""
+    global HILITE, BG_TOP, BG_BOT, PARTICLE, THEME
+    th = THEMES.get(name) or THEMES["sinyal"]
+    THEME = name if name in THEMES else "sinyal"
+    ACCENTS[:] = th["accents"]   # Listeyi yerinde değiştir (başka modüller aynı listeyi kullanıyor)
+    HILITE = th["hilite"]
+    BG_TOP, BG_BOT = th["bg"]
+    PARTICLE = th["particle"]
 
 HEADLINE_Y = 760      # Başlık bandının merkezi
 SUBTITLE_Y = 1290     # Altyazının üst kenarı (platform arayüzünün altta kapladığı alanın üstünde)
@@ -152,6 +173,14 @@ def build_background(seed: int) -> np.ndarray:
 
     grid = Image.new("RGBA", (bw, bh), (0, 0, 0, 0))
     g = ImageDraw.Draw(grid)
+    if THEME == "manga":  # Manga baskısı gibi nokta deseni (ızgara yerine)
+        step = 44
+        for yy in range(0, bh + step, step):
+            for x in range(0, bw + step, step):
+                r = step * 0.38 * ((x / bw + (1 - yy / bh)) / 2)
+                if r > 1:
+                    g.ellipse([x - r, yy - r, x + r, yy + r], fill=(255, 255, 255, 13))
+        return np.asarray(Image.alpha_composite(base, grid).convert("RGB"))
     for x in range(0, bw, 90):
         g.line([(x, 0), (x, bh)], fill=(255, 255, 255, 9), width=1)
     for yy in range(0, bh, 90):
@@ -281,8 +310,8 @@ class Renderer:
         self.particles = [(rng.uniform(0, W), rng.uniform(0, H), rng.uniform(20, 70), rng.randint(2, 5))
                           for _ in range(45)]
         self.handle = (meta.get("kanal_adi") or "").strip() or "sinyal"
-        from ..brand import draw_icon
-        self.logo = draw_icon(46)  # Köşedeki marka simgesi
+        from ..brand import icon_for
+        self.logo = icon_for(THEME, 46)  # Köşedeki marka simgesi
         self.category = upper(meta.get("kategori") or "", self.lang)
         self.source = meta.get("kaynak_notu") or ""
 
@@ -309,7 +338,7 @@ class Renderer:
         for x, y0, sp, r in self.particles:
             y = (y0 - sp * t) % H
             xx = x + 12 * math.sin(t + y0)
-            d.ellipse([xx - r, y - r, xx + r, y + r], fill=(110, 110, 170))
+            d.ellipse([xx - r, y - r, xx + r, y + r], fill=PARTICLE)
 
         # 3) Sahne süsleri (başlığın arkasında)
         if si in self.bursts:

@@ -10,7 +10,8 @@ from typing import Callable
 
 from ..config import ROOT
 from . import audio, tts
-from .render import ACCENTS, Scene, Timeline, render
+from .ffmpeg import make_cover
+from .render import ACCENTS, Scene, Timeline, apply_theme, render
 
 SCENE_GAP = 0.12   # Sahneler arası nefes (sn)
 TAIL = 0.6         # Sondaki bekleme (sn)
@@ -72,6 +73,8 @@ def make_video(topic: dict, videos_dir: Path, cfg: dict, date_str: str, index: i
     topic = view
     vcfg = cfg.get("video", {})
     tcfg = cfg.get("tts", {})
+    kanal = cfg.get("kanal") or {}
+    apply_theme(kanal.get("tema", "sinyal"))
     videos_dir.mkdir(parents=True, exist_ok=True)
     # Aynı konunun iki dili yan yana dursun: ..._01_konu-adi_tr / _en
     stem = f"{date_str}_{index + 1:02d}_{slugify(base_title)}_{lang}"
@@ -120,6 +123,7 @@ def make_video(topic: dict, videos_dir: Path, cfg: dict, date_str: str, index: i
         out_mp4 = videos_dir / f"{stem}.mp4"
         meta_render["kanal_adi"] = vcfg.get("kanal_adi", "")
         render(tl, meta_render, mix_wav, out_mp4, log, preset=vcfg.get("kodlama_hizi", "veryfast"))
+        cover = make_cover(out_mp4, log)
     finally:
         shutil.rmtree(tmp, ignore_errors=True)
 
@@ -128,8 +132,10 @@ def make_video(topic: dict, videos_dir: Path, cfg: dict, date_str: str, index: i
     title = (topic.get("ekran_basligi") or topic.get("baslik") or "")[:90]
     meta = {
         "id": stem,
+        "kanal": kanal.get("kod", "sinyal"),
         "dil": lang,
         "video": out_mp4.name,
+        "kapak": cover.name if cover else "",
         "olusturma": datetime.now().isoformat(timespec="seconds"),
         "durum": "onay_bekliyor",
         "baslik": topic.get("baslik", ""),

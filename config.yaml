@@ -3,6 +3,14 @@
 #  Kaynak eklemek/çıkarmak için sadece bu dosyayı düzenlemen yeterli.
 # =====================================================================
 
+# Kanal bilgisi (bot birden fazla kanalı yönetir; diğer kanallar kanallar/ klasöründe)
+kanal:
+  kod: sinyal
+  ad: Sinyal
+  icerik: yapay_zeka        # Yapay zekâya giden talimat türü (trendbot/prompts.py)
+  tema: sinyal              # Video renkleri ve köşe logosu
+  upload_post_profil: ""    # Boş = GitHub'daki UPLOAD_POST_USER (default)
+
 genel:
   saat_araligi: 36          # Son kaç saatin haberleri taransın
   konu_sayisi: 5            # Günlük seçilecek konu sayısı (4-5 önerilir)
