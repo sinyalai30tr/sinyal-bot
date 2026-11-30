@@ -1,6 +1,6 @@
 {
   "sahip": 6303967526,
-  "offset": 203154963,
+  "offset": 203154964,
   "bekleyen": {
     "d8a87fb1": {
       "id": "2026-11-29_01_google-hesabi-gemini-yuzunden-mi-kapatil_tr",
@@ -55,6 +55,66 @@
       "kaynak_notu": "Kaynak: Hacker News",
       "file_id": "BAACAgQAAxkDAAMeawx4O7xuZm0SF6_VgCBwbNMn9DMAAhciAAKoTWhQELjKFp12S2s9BA",
       "message_id": 30
+    },
+    "70970528": {
+      "id": "2026-11-30_01_anthropic-ten-sifrelemede-buyuk-kirilma_tr",
+      "kanal": "sinyal",
+      "dil": "tr",
+      "video": "2026-11-30_01_anthropic-ten-sifrelemede-buyuk-kirilma_tr.mp4",
+      "kapak": "video.jpg",
+      "olusturma": "2026-11-30T06:05:59",
+      "durum": "onay_bekliyor",
+      "baslik": "Anthropic'ten Şifrelemede Büyük Kırılma",
+      "youtube_baslik": "Şifreler Kırılıyor Mu? #Shorts",
+      "aciklama": "Anthropic'in kriptografi alanındaki yeni başarısı dijital dünyayı sarsıyor.\n\n#yapayzeka #teknoloji #Anthropic #sifreleme #guvenlik #Shorts",
+      "senaryo": "Yapay zeka tüm şifreleri çözmeye çok yakın! Anthropic, teorik şifre analizinde büyük bir eşiği aştı. Peki bu durum mevcut dijital güvenliğimiz için ne anlama geliyor? Sizce verilerimiz güvende mi? Düşüncelerinizi yazın ve takip edin.",
+      "kaynaklar": [
+        {
+          "baslik": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
+          "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
+          "kaynak": "Hacker News",
+          "tartisma": "https://news.ycombinator.com/item?id=50691466"
+        },
+        {
+          "baslik": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
+          "url": "https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3",
+          "kaynak": "Hacker News",
+          "tartisma": "https://news.ycombinator.com/item?id=50692564"
+        }
+      ],
+      "dogrulanacaklar": [
+        "Kriptanaliz başarısının pratik şifrelemeye etkisi ne kadar sürecek?"
+      ],
+      "ses": "erkek",
+      "tts_motoru": "edge-tts",
+      "sure_sn": 19.5,
+      "paylasim_sonuclari": {},
+      "sahneler": [
+        {
+          "tip": "hook",
+          "ekran": "Şifrelemede devrim mi?",
+          "seslendirme": "Yapay zeka tüm şifreleri çözmeye çok yakın!"
+        },
+        {
+          "tip": "bilgi",
+          "ekran": "Anthropic kripto analizde",
+          "seslendirme": "Anthropic, teorik şifre analizinde büyük bir eşiği aştı."
+        },
+        {
+          "tip": "soru",
+          "ekran": "MIT paneli toplandı",
+          "seslendirme": "Peki bu durum mevcut dijital güvenliğimiz için ne anlama geliyor?"
+        },
+        {
+          "tip": "kapanis",
+          "ekran": "Takip etmeyi unutma",
+          "seslendirme": "Sizce verilerimiz güvende mi? Düşüncelerinizi yazın ve takip edin."
+        }
+      ],
+      "kategori": "Model / Güncelleme",
+      "kaynak_notu": "Kaynak: Hacker News",
+      "file_id": "BAACAgQAAxkDAAMkaw0SSTbOvs_rN1LBf2HTLAx1uIsAAoEfAAKj72hQ8roGVzbeV3w9BA",
+      "message_id": 36
     }
   },
   "gecmis": [
