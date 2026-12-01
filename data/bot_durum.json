@@ -115,6 +115,66 @@
       "kaynak_notu": "Kaynak: Hacker News",
       "file_id": "BAACAgQAAxkDAAMkaw0SSTbOvs_rN1LBf2HTLAx1uIsAAoEfAAKj72hQ8roGVzbeV3w9BA",
       "message_id": 36
+    },
+    "c7bdcf99": {
+      "id": "2026-12-01_01_gegege-no-kitaro-20-yil-sonra-geri-donuy_tr",
+      "kanal": "manga",
+      "dil": "tr",
+      "video": "2026-12-01_01_gegege-no-kitaro-20-yil-sonra-geri-donuy_tr.mp4",
+      "kapak": "2026-12-01_01_gegege-no-kitaro-20-yil-sonra-geri-donuy_tr.jpg",
+      "olusturma": "2026-12-01T07:05:44",
+      "durum": "onay_bekliyor",
+      "baslik": "GeGeGe no Kitaro 20 Yıl Sonra Geri Dönüyor",
+      "youtube_baslik": "GeGeGe no Kitaro Geri Dönüyor #Shorts",
+      "aciklama": "GeGeGe no Kitaro, 5. sezonun 20. yılını yepyeni bir kısa filmle kutlamaya hazırlanıyor! Detaylar videoda.\n\n#anime #manga #animeturkiye #GeGeGenokitaro #ToeiAnimation #Shorts",
+      "senaryo": "Efsane seri GeGeGe no Kitaro geri dönüyor! Beşinci sezonun yirminci yılı şerefine yepyeni bir kısa film duyuruldu. 101. bölüm olarak adlandırılan bu özel yapım iki bin yirmi yedi sonbaharında yayında olacak. Klasik animeleri sever misin? Yorumlarda buluşalım, takip etmeyi unutma!",
+      "kaynaklar": [
+        {
+          "baslik": "GeGeGe no Kitaro Celebrates Fifth Anime Adaptation's 20th Anniversary with New Short Film",
+          "url": "https://crunchyroll.com/news/latest/2026/11/30/gegege-no-kitaro-fifth-anime-adaptation-20th-anniversary-short-film",
+          "kaynak": "Crunchyroll News, Google Haberler (anime)",
+          "tartisma": ""
+        },
+        {
+          "baslik": "'Gegege no Kitarou' 5th Season Gets Sequel Short in Fall 2027",
+          "url": "https://myanimelist.net/news/75002000?_location=rss",
+          "kaynak": "MyAnimeList",
+          "tartisma": ""
+        }
+      ],
+      "dogrulanacaklar": [
+        "Film süresi ve net vizyon tarihi gibi detaylar ilerleyen günlerde kesinleşecek."
+      ],
+      "ses": "erkek",
+      "tts_motoru": "edge-tts",
+      "sure_sn": 22.2,
+      "paylasim_sonuclari": {},
+      "sahneler": [
+        {
+          "tip": "hook",
+          "ekran": "Efsane seri geri dönüyor!",
+          "seslendirme": "Efsane seri GeGeGe no Kitaro geri dönüyor!"
+        },
+        {
+          "tip": "bilgi",
+          "ekran": "20. yıla özel film",
+          "seslendirme": "Beşinci sezonun yirminci yılı şerefine yepyeni bir kısa film duyuruldu."
+        },
+        {
+          "tip": "rakam",
+          "ekran": "2027 Sonbahar",
+          "seslendirme": "101. bölüm olarak adlandırılan bu özel yapım iki bin yirmi yedi sonbaharında yayında olacak."
+        },
+        {
+          "tip": "kapanis",
+          "ekran": "Sen izledin mi?",
+          "seslendirme": "Klasik animeleri sever misin? Yorumlarda buluşalım, takip etmeyi unutma!"
+        }
+      ],
+      "kategori": "Yeni Sezon",
+      "kaynak_notu": "Kaynak: Crunchyroll News, MyAnimeList",
+      "file_id": "BAACAgQAAxkDAAMnaw5xyeyrm-2aww03AAFj6hwTdU7uAAJsIgACo-9wUMDutjNkENtdPQQ",
+      "message_id": 39
     }
   },
   "gecmis": [
