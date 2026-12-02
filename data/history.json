@@ -264,6 +264,71 @@
       "title": "Jensen Huang scheduled to testify before Congress this week",
       "norm_title": "jensen huang scheduled to testify before congress this week",
       "date": "2026-11-30"
+    },
+    "https://theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date": {
+      "title": "Muse Charm launches this week, and it’s going on sale today",
+      "norm_title": "muse charm launches this week and it s going on sale today",
+      "date": "2026-12-02"
+    },
+    "https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale": {
+      "title": "Meta’s Muse Charm is officially on sale",
+      "norm_title": "meta s muse charm is officially on sale",
+      "date": "2026-12-02"
+    },
+    "https://theverge.com/tech/1048416/google-ai-training-settings-search-history": {
+      "title": "Google will allow you to opt out of AI training without losing your search history",
+      "norm_title": "google will allow you to opt out of ai training without losing your search history",
+      "date": "2026-12-02"
+    },
+    "https://webrazzi.com/2026/12/01/google-kullanici-verilerinin-yapay-zeka-egitiminde-kullanilmasina-yonelik-politikasini-degistiriyor": {
+      "title": "Google, kullanıcı verilerinin yapay zeka eğitiminde kullanılmasına yönelik politikasını değiştiriyor",
+      "norm_title": "google kullanıcı verilerinin yapay zeka eğitiminde kullanılmasına yönelik politikasını değiştiriyor",
+      "date": "2026-12-02"
+    },
+    "https://theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped": {
+      "title": "Anthropic seemed poised to end privacy — then its research dropped",
+      "norm_title": "anthropic seemed poised to end privacy then its research dropped",
+      "date": "2026-12-02"
+    },
+    "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means": {
+      "title": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
+      "norm_title": "forget the hyperbole here s what anthropic s encryption paper really means",
+      "date": "2026-12-02"
+    },
+    "https://technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually": {
+      "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
+      "norm_title": "anthropic s bombshell cryptography breakthrough is kind of fine actually",
+      "date": "2026-12-02"
+    },
+    "https://webrazzi.com/2026/12/01/anthropic-claude-ile-kuantum-sonrasi-sifrelemede-onemli-bir-kesfe-imza-atti": {
+      "title": "Anthropic, Claude ile kuantum sonrası şifrelemede önemli bir keşfe imza attı",
+      "norm_title": "anthropic claude ile kuantum sonrası şifrelemede önemli bir keşfe imza attı",
+      "date": "2026-12-02"
+    },
+    "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust": {
+      "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
+      "norm_title": "amazon releases its first open weight model ergo to protect enterprise exhaust",
+      "date": "2026-12-02"
+    },
+    "https://openai.com/index/openai-aws-reinvent-2026": {
+      "title": "OpenAI and AWS expand partnership at re:Invent",
+      "norm_title": "openai and aws expand partnership at re invent",
+      "date": "2026-12-02"
+    },
+    "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year": {
+      "title": "SpaceX is planning to launch $19 billion of chips into space every year",
+      "norm_title": "spacex is planning to launch 19 billion of chips into space every year",
+      "date": "2026-12-02"
+    },
+    "https://theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space": {
+      "title": "Nvidia reveals AI servers designed for SpaceX satellites that will launch next year",
+      "norm_title": "nvidia reveals ai servers designed for spacex satellites that will launch next year",
+      "date": "2026-12-02"
+    },
+    "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations": {
+      "title": "SpaceX wants to power Starmind data center by skirting major source air pollution regulations",
+      "norm_title": "spacex wants to power starmind data center by skirting major source air pollution regulations",
+      "date": "2026-12-02"
     }
   },
   "topics": [
@@ -446,6 +511,26 @@
     {
       "title": "Jensen Huang Kongre Önüne Çıkıyor",
       "date": "2026-11-30"
+    },
+    {
+      "title": "Meta'nın Yeni Yapay Zeka Cihazı Muse Charm Satışta",
+      "date": "2026-12-02"
+    },
+    {
+      "title": "Google'dan Arama Geçmişi ve Yapay Zeka Politika Değişikliği",
+      "date": "2026-12-02"
+    },
+    {
+      "title": "Anthropic'ten Kuantum Sonrası Şifrelemede Büyük Keşif",
+      "date": "2026-12-02"
+    },
+    {
+      "title": "Amazon'dan İlk Açık Ağırlıklı Model: Ergo",
+      "date": "2026-12-02"
+    },
+    {
+      "title": "SpaceX ve Nvidia Uzayda Yapay Zeka Veri Merkezi Kuruyor",
+      "date": "2026-12-02"
     }
   ]
 }

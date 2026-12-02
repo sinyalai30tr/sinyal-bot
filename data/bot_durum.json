@@ -175,6 +175,61 @@
       "kaynak_notu": "Kaynak: Crunchyroll News, MyAnimeList",
       "file_id": "BAACAgQAAxkDAAMnaw5xyeyrm-2aww03AAFj6hwTdU7uAAJsIgACo-9wUMDutjNkENtdPQQ",
       "message_id": 39
+    },
+    "fa5b4f8c": {
+      "id": "2026-12-02_01_meta-nin-yeni-yapay-zeka-cihazi-muse-cha_tr",
+      "kanal": "sinyal",
+      "dil": "tr",
+      "video": "2026-12-02_01_meta-nin-yeni-yapay-zeka-cihazi-muse-cha_tr.mp4",
+      "kapak": "2026-12-02_01_meta-nin-yeni-yapay-zeka-cihazi-muse-cha_tr.jpg",
+      "olusturma": "2026-12-02T07:05:11",
+      "durum": "onay_bekliyor",
+      "baslik": "Meta'nın Yeni Yapay Zeka Cihazı Muse Charm Satışta",
+      "youtube_baslik": "Meta Muse Charm Satışta #Shorts",
+      "aciklama": "Meta'nın tamagotchi benzeri yeni yapay zeka giyilebilir cihazı Muse Charm 299 dolardan satışa çıktı.\n\n#yapayzeka #teknoloji #Meta #MuseCharm #giyilebilirteknoloji #Shorts",
+      "senaryo": "Meta'nın yeni yapay zeka cihazı satışa çıktı! Tamagotchi'yi anımsatan bu küçük ekranlı giyilebilir cihazın fiyatı 299 dolar. Sizce bu tarz cihazlar hayatımıza girecek mi? Yorumlarda buluşalım!",
+      "kaynaklar": [
+        {
+          "baslik": "Muse Charm launches this week, and it’s going on sale today",
+          "url": "https://www.theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date",
+          "kaynak": "The Verge AI",
+          "tartisma": ""
+        },
+        {
+          "baslik": "Meta’s Muse Charm is officially on sale",
+          "url": "https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/",
+          "kaynak": "TechCrunch AI",
+          "tartisma": ""
+        }
+      ],
+      "dogrulanacaklar": [
+        "Cihazın Türkiye'de satışa çıkıp çıkmayacağı belirsiz"
+      ],
+      "ses": "kadin",
+      "tts_motoru": "edge-tts",
+      "sure_sn": 16.2,
+      "paylasim_sonuclari": {},
+      "sahneler": [
+        {
+          "tip": "hook",
+          "ekran": "Meta Muse Charm Satışta!",
+          "seslendirme": "Meta'nın yeni yapay zeka cihazı satışa çıktı!"
+        },
+        {
+          "tip": "bilgi",
+          "ekran": "Tamagotchi Gibi Küçük",
+          "seslendirme": "Tamagotchi'yi anımsatan bu küçük ekranlı giyilebilir cihazın fiyatı 299 dolar."
+        },
+        {
+          "tip": "kapanis",
+          "ekran": "Alır mısınız?",
+          "seslendirme": "Sizce bu tarz cihazlar hayatımıza girecek mi? Yorumlarda buluşalım!"
+        }
+      ],
+      "kategori": "Yeni Araç",
+      "kaynak_notu": "Kaynak: The Verge AI, TechCrunch AI",
+      "file_id": "BAACAgQAAxkDAAMoaw_DKRSJiQqC1N-HiOnwgOFnT6MAAjIoAAIEuXlQ1cEO7kVIBv49BA",
+      "message_id": 40
     }
   },
   "gecmis": [
