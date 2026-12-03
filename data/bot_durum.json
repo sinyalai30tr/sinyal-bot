@@ -230,6 +230,72 @@
       "kaynak_notu": "Kaynak: The Verge AI, TechCrunch AI",
       "file_id": "BAACAgQAAxkDAAMoaw_DKRSJiQqC1N-HiOnwgOFnT6MAAjIoAAIEuXlQ1cEO7kVIBv49BA",
       "message_id": 40
+    },
+    "73015876": {
+      "id": "2026-12-03_01_the-one-piece-remake-tarihi_tr",
+      "kanal": "manga",
+      "dil": "tr",
+      "video": "2026-12-03_01_the-one-piece-remake-tarihi_tr.mp4",
+      "kapak": "2026-12-03_01_the-one-piece-remake-tarihi_tr.jpg",
+      "olusturma": "2026-12-03T07:22:41",
+      "durum": "onay_bekliyor",
+      "baslik": "The One Piece Remake Tarihi",
+      "youtube_baslik": "The One Piece Remake #Shorts",
+      "aciklama": "The One Piece anime yeniden çevrimi için tarih açıklandı! 4 Şubat'ta Netflix'teyiz.\n\n#anime #manga #animeturkiye #OnePiece #TheOnePiece #Netflix #Shorts",
+      "senaryo": "The One Piece için geri sayım başladı! WIT Studio imzalı yeniden çevrim 4 Şubat'ta Netflix'te yayına giriyor. Luffy, Zoro ve Nami gibi ana karakterlerin orijinal sesleri rollerine geri dönüyor. Bu remake'i izleyecek misin? Takip etmeyi unutma!",
+      "kaynaklar": [
+        {
+          "baslik": "THE ONE PIECE Anime Sets Season 1 Premiere Date in New Trailer",
+          "url": "https://crunchyroll.com/news/latest/2026/12/2/the-one-piece-anime-season-1-premiere-date-trailer-cast",
+          "kaynak": "Crunchyroll News, Google Haberler (anime)",
+          "tartisma": ""
+        },
+        {
+          "baslik": "The One Piece Anime Remake's Trailer Confirms Return of More Voices, February 4 Global Debut",
+          "url": "https://www.animenewsnetwork.com/news/2026-12-02/the-one-piece-anime-remake-trailer-confirms-return-of-more-voices-february-4-global-debut/.244410",
+          "kaynak": "Anime News Network",
+          "tartisma": ""
+        },
+        {
+          "baslik": "THE ONE PIECE Remake Main Trailer and Key Art Revealed, Premieres February 4 on Netflix",
+          "url": "https://animecorner.me/the-one-piece-remake-main-trailer-and-key-art-revealed-premieres-february-4-on-netflix/",
+          "kaynak": "Anime Corner",
+          "tartisma": ""
+        }
+      ],
+      "dogrulanacaklar": [
+        "Küresel yayın saati ve detayları"
+      ],
+      "ses": "erkek",
+      "tts_motoru": "edge-tts",
+      "sure_sn": 20.9,
+      "paylasim_sonuclari": {},
+      "sahneler": [
+        {
+          "tip": "hook",
+          "ekran": "The One Piece Başlıyor",
+          "seslendirme": "The One Piece için geri sayım başladı!"
+        },
+        {
+          "tip": "bilgi",
+          "ekran": "4 Şubat 2027",
+          "seslendirme": "WIT Studio imzalı yeniden çevrim 4 Şubat'ta Netflix'te yayına giriyor."
+        },
+        {
+          "tip": "rakam",
+          "ekran": "Efsane Kadro Dönüyor",
+          "seslendirme": "Luffy, Zoro ve Nami gibi ana karakterlerin orijinal sesleri rollerine geri dönüyor."
+        },
+        {
+          "tip": "kapanis",
+          "ekran": "Sen Bekliyor Musun?",
+          "seslendirme": "Bu remake'i izleyecek misin? Takip etmeyi unutma!"
+        }
+      ],
+      "kategori": "Duyuru",
+      "kaynak_notu": "Kaynak: Crunchyroll News, Anime News Network",
+      "file_id": "BAACAgQAAxkDAAMqaxEYw7Iic_0OJTpgQm5S4NLgyMwAAvgiAAJ5H4lQ8NFwRJtqNBI9BA",
+      "message_id": 42
     }
   },
   "gecmis": [
