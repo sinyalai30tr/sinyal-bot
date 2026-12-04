@@ -296,6 +296,90 @@
       "kaynak_notu": "Kaynak: Crunchyroll News, Anime News Network",
       "file_id": "BAACAgQAAxkDAAMqaxEYw7Iic_0OJTpgQm5S4NLgyMwAAvgiAAJ5H4lQ8NFwRJtqNBI9BA",
       "message_id": 42
+    },
+    "518a5562": {
+      "id": "2026-12-04_01_nvidia-ceo-su-jensen-huang-in-kongre-dek_tr",
+      "kanal": "sinyal",
+      "dil": "tr",
+      "video": "2026-12-04_01_nvidia-ceo-su-jensen-huang-in-kongre-dek_tr.mp4",
+      "kapak": "2026-12-04_01_nvidia-ceo-su-jensen-huang-in-kongre-dek_tr.jpg",
+      "olusturma": "2026-12-04T05:57:07",
+      "durum": "onay_bekliyor",
+      "baslik": "Nvidia CEO'su Jensen Huang'ın Kongre'deki Zor Anları",
+      "youtube_baslik": "Nvidia CEO'su Kongre'de #Shorts",
+      "aciklama": "Nvidia CEO'su Jensen Huang'ın Senato duruşmasındaki zor anları ve çip kaçakçılığı iddiaları gündemde.\n\n#yapayzeka #teknoloji #Nvidia #JensenHuang #Haberler #Shorts",
+      "senaryo": "Jensen Huang Kongre'de zor durumda! Soruşturma açılabilir. Senatörler Nvidia CEO'sunu çip kaçakçılığı ve tedarik sızıntıları konusunda sıkıştırdı. Peki bu durum yapay zeka çip tedariğini nasıl etkiler? Sizce Jensen Huang görevde kalabilecek mi? Yorumlara yazın, takip edin.",
+      "kaynaklar": [
+        {
+          "baslik": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+          "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+          "kaynak": "TechCrunch AI",
+          "tartisma": ""
+        },
+        {
+          "baslik": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
+          "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
+          "kaynak": "TechCrunch AI",
+          "tartisma": ""
+        },
+        {
+          "baslik": "Silicon Valley, is this your king?",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
+          "kaynak": "The Verge AI",
+          "tartisma": ""
+        },
+        {
+          "baslik": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
+          "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
+          "kaynak": "TechCrunch AI",
+          "tartisma": ""
+        },
+        {
+          "baslik": "‘The board did not ask me to leave,’ Jensen Huang says",
+          "url": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/",
+          "kaynak": "TechCrunch AI",
+          "tartisma": ""
+        },
+        {
+          "baslik": "Huang explains why Nvidia banned Megaspeed in June 2025",
+          "url": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
+          "kaynak": "TechCrunch AI",
+          "tartisma": ""
+        }
+      ],
+      "dogrulanacaklar": [
+        "Adalet Bakanlığı sevk kararının resmiyete dökülüp dökülmediği"
+      ],
+      "ses": "erkek",
+      "tts_motoru": "edge-tts",
+      "sure_sn": 23.1,
+      "paylasim_sonuclari": {},
+      "sahneler": [
+        {
+          "tip": "hook",
+          "ekran": "Jensen Huang Kongre'de Zor Anlar",
+          "seslendirme": "Jensen Huang Kongre'de zor durumda! Soruşturma açılabilir."
+        },
+        {
+          "tip": "bilgi",
+          "ekran": "Çip Kaçakçılığı ve İstifa",
+          "seslendirme": "Senatörler Nvidia CEO'sunu çip kaçakçılığı ve tedarik sızıntıları konusunda sıkıştırdı."
+        },
+        {
+          "tip": "soru",
+          "ekran": "Adalet Bakanlığı Soruşturması",
+          "seslendirme": "Peki bu durum yapay zeka çip tedariğini nasıl etkiler?"
+        },
+        {
+          "tip": "kapanis",
+          "ekran": "Takip Etmeyi Unutma",
+          "seslendirme": "Sizce Jensen Huang görevde kalabilecek mi? Yorumlara yazın, takip edin."
+        }
+      ],
+      "kategori": "Sektör Haberi",
+      "kaynak_notu": "Kaynak: TechCrunch AI, The Verge AI",
+      "file_id": "BAACAgQAAxkDAAMraxJWNQYJsvin06koY8Zo3ArWkqoAAmUhAAJ5H5FQ9sJC6CshX1M9BA",
+      "message_id": 43
     }
   },
   "gecmis": [

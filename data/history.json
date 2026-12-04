@@ -329,6 +329,66 @@
       "title": "SpaceX wants to power Starmind data center by skirting major source air pollution regulations",
       "norm_title": "spacex wants to power starmind data center by skirting major source air pollution regulations",
       "date": "2026-12-02"
+    },
+    "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate": {
+      "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+      "norm_title": "nvidia ceo jensen huang s credibility takes a beating in the senate",
+      "date": "2026-12-04"
+    },
+    "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says": {
+      "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
+      "norm_title": "jensen huang lied to congress and should be prosecuted warren says",
+      "date": "2026-12-04"
+    },
+    "https://theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress": {
+      "title": "Silicon Valley, is this your king?",
+      "norm_title": "silicon valley is this your king",
+      "date": "2026-12-04"
+    },
+    "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling": {
+      "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
+      "norm_title": "nvidia ceo jensen huang blamed supply chain leakages for chip smuggling",
+      "date": "2026-12-04"
+    },
+    "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says": {
+      "title": "‘The board did not ask me to leave,’ Jensen Huang says",
+      "norm_title": "the board did not ask me to leave jensen huang says",
+      "date": "2026-12-04"
+    },
+    "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025": {
+      "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
+      "norm_title": "huang explains why nvidia banned megaspeed in june 2025",
+      "date": "2026-12-04"
+    },
+    "https://theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors": {
+      "title": "Rumors of the encryption AI apocalypse keep coming",
+      "norm_title": "rumors of the encryption ai apocalypse keep coming",
+      "date": "2026-12-04"
+    },
+    "https://theverge.com/tech/1049354/bitcoin-prices-sink-ai-cryptography-security": {
+      "title": "Bitcoin prices plunge after warnings of AI cryptography risks",
+      "norm_title": "bitcoin prices plunge after warnings of ai cryptography risks",
+      "date": "2026-12-04"
+    },
+    "https://theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming": {
+      "title": "Google has a new game-making tool for ‘co-creation’ with AI",
+      "norm_title": "google has a new game making tool for co creation with ai",
+      "date": "2026-12-04"
+    },
+    "https://theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns": {
+      "title": "Amazon bans AI toys that taught kids about bondage and finding knives",
+      "norm_title": "amazon bans ai toys that taught kids about bondage and finding knives",
+      "date": "2026-12-04"
+    },
+    "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex": {
+      "title": "Amazon tightens safety rules after AI toys teach kids about knives and sex",
+      "norm_title": "amazon tightens safety rules after ai toys teach kids about knives and sex",
+      "date": "2026-12-04"
+    },
+    "https://webrazzi.com/2026/12/03/google-uc-kat-daha-hizli-sesli-yanit-veren-gemini-4-live-ve-gemini-4-live-translate-i-tanitti": {
+      "title": "Google, üç kat daha hızlı sesli yanıt veren Gemini 4 Live ve Gemini 4 Live Translate'i tanıttı",
+      "norm_title": "google üç kat daha hızlı sesli yanıt veren gemini 4 live ve gemini 4 live translate i tanıttı",
+      "date": "2026-12-04"
     }
   },
   "topics": [
@@ -531,6 +591,26 @@
     {
       "title": "SpaceX ve Nvidia Uzayda Yapay Zeka Veri Merkezi Kuruyor",
       "date": "2026-12-02"
+    },
+    {
+      "title": "Nvidia CEO'su Jensen Huang'ın Kongre'deki Zor Anları",
+      "date": "2026-12-04"
+    },
+    {
+      "title": "Yapay Zeka Kriptografiyi Tehdit Ediyor: Bitcoin Çakıldı",
+      "date": "2026-12-04"
+    },
+    {
+      "title": "Google'dan Yapay Zeka Destekli Oyun Aracı: Pillowfort",
+      "date": "2026-12-04"
+    },
+    {
+      "title": "Amazon Güvenlik Gerekçesiyle Yapay Zeka Oyuncaklarını Yasakladı",
+      "date": "2026-12-04"
+    },
+    {
+      "title": "Google'dan Üç Kat Daha Hızlı Sesli Yanıt: Gemini 4 Live",
+      "date": "2026-12-04"
     }
   ]
 }
