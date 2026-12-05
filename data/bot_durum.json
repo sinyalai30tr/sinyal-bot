@@ -380,6 +380,70 @@
       "kaynak_notu": "Kaynak: TechCrunch AI, The Verge AI",
       "file_id": "BAACAgQAAxkDAAMraxJWNQYJsvin06koY8Zo3ArWkqoAAmUhAAJ5H5FQ9sJC6CshX1M9BA",
       "message_id": 43
+    },
+    "7e514d7b": {
+      "id": "2026-12-05_01_jojo-steel-ball-run-4-etap-fragmani-geld_tr",
+      "kanal": "manga",
+      "dil": "tr",
+      "video": "2026-12-05_01_jojo-steel-ball-run-4-etap-fragmani-geld_tr.mp4",
+      "kapak": "2026-12-05_01_jojo-steel-ball-run-4-etap-fragmani-geld_tr.jpg",
+      "olusturma": "2026-12-05T05:51:30",
+      "durum": "onay_bekliyor",
+      "baslik": "JoJo Steel Ball Run 4. Etap Fragmanı Geldi",
+      "youtube_baslik": "JoJo Steel Ball Run Yeni Fragman #Shorts",
+      "aciklama": "JoJo's Bizarre Adventure: Steel Ball Run 4. etap tanıtım fragmanı paylaşıldı! 12 yeni bölüm gelecek yıl geliyor.\n\n#anime #animeturkiye #JoJo #SteelBallRun #JJBA #AnimeHaber #Shorts",
+      "senaryo": "JoJo hayranları ekran başına, beklenen büyük efsane geri dönüyor! Steel Ball Run animesinin merakla beklenen dördüncü etap tanıtım fragmanı nihayet yayınlandı. Ama asıl sürpriz şu: çılgın çöl yarışının en kritik anlarına geçiyoruz. Önümüzdeki yıl tam on iki yepyeni bölüm ekranlarda fırtına gibi esecek. Peki Johnny ve Gyro bu amansız yarışı sence kazanabilecek mi? Senin favori JoJo karakterin kim? Yorum yaz ve bizi takip et!",
+      "kaynaklar": [
+        {
+          "baslik": "STEEL BALL RUN JoJo's Bizarre Adventure Anime Releases 4th STAGE Teaser Trailer",
+          "url": "https://crunchyroll.com/news/latest/2026/12/4/steel-ball-run-jojo-s-bizarre-adventure-4th-stage-anime-trailer",
+          "kaynak": "Crunchyroll News, Google Haberler (anime)",
+          "tartisma": ""
+        }
+      ],
+      "dogrulanacaklar": [
+        "12 bölümün gelecek yıl içindeki tam yayın ayı açıklanmadı, yıl bilgisi doğru."
+      ],
+      "ses": "erkek",
+      "tts_motoru": "edge-tts",
+      "sure_sn": 29.9,
+      "paylasim_sonuclari": {},
+      "sahneler": [
+        {
+          "tip": "hook",
+          "ekran": "Steel Ball Run Geliyor",
+          "seslendirme": "JoJo hayranları ekran başına, beklenen büyük efsane geri dönüyor!"
+        },
+        {
+          "tip": "bilgi",
+          "ekran": "4. Etap Fragmanı Çıktı",
+          "seslendirme": "Steel Ball Run animesinin merakla beklenen dördüncü etap tanıtım fragmanı nihayet yayınlandı."
+        },
+        {
+          "tip": "bilgi",
+          "ekran": "Büyük Çöl Yarışı",
+          "seslendirme": "Ama asıl sürpriz şu: çılgın çöl yarışının en kritik anlarına geçiyoruz."
+        },
+        {
+          "tip": "rakam",
+          "ekran": "12 Yeni Bölüm Seneye",
+          "seslendirme": "Önümüzdeki yıl tam on iki yepyeni bölüm ekranlarda fırtına gibi esecek."
+        },
+        {
+          "tip": "soru",
+          "ekran": "Yarışı Kim Kazanacak?",
+          "seslendirme": "Peki Johnny ve Gyro bu amansız yarışı sence kazanabilecek mi?"
+        },
+        {
+          "tip": "kapanis",
+          "ekran": "Takipte Kalın",
+          "seslendirme": "Senin favori JoJo karakterin kim? Yorum yaz ve bizi takip et!"
+        }
+      ],
+      "kategori": "Fragman",
+      "kaynak_notu": "Kaynak: Crunchyroll News",
+      "file_id": "BAACAgQAAxkDAAMsaxOmZc9Wafejj6y7oAb00bE4IFYAAnseAALvmqFQRpZT4_mIEWA9BA",
+      "message_id": 44
     }
   },
   "gecmis": [
