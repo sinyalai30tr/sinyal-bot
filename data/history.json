@@ -389,6 +389,41 @@
       "title": "Google, üç kat daha hızlı sesli yanıt veren Gemini 4 Live ve Gemini 4 Live Translate'i tanıttı",
       "norm_title": "google üç kat daha hızlı sesli yanıt veren gemini 4 live ve gemini 4 live translate i tanıttı",
       "date": "2026-12-04"
+    },
+    "https://mistral.ai/products/vibe": {
+      "title": "Mistral Vibe: The coding agent for chonky codebases",
+      "norm_title": "mistral vibe the coding agent for chonky codebases",
+      "date": "2026-12-06"
+    },
+    "https://anthropic.com/news/joint-statement-cryptography": {
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "norm_title": "joint statement from anthropic and openai on recent advances in cryptography",
+      "date": "2026-12-06"
+    },
+    "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat": {
+      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+      "norm_title": "openai and anthropic say newfound cryptography vulnerabilities aren t an immediate threat",
+      "date": "2026-12-06"
+    },
+    "https://theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography": {
+      "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+      "norm_title": "openai and anthropic found weaknesses in internet cryptography",
+      "date": "2026-12-06"
+    },
+    "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts": {
+      "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+      "norm_title": "youtube says it s cutting off fully ai tracks from subscription payouts",
+      "date": "2026-12-06"
+    },
+    "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf": {
+      "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+      "norm_title": "openai smooth four dimensional poincaré conjecture disproved pdf",
+      "date": "2026-12-06"
+    },
+    "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips": {
+      "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+      "norm_title": "tsmc adds 100b to arizona factory because everyone is thirsty for chips",
+      "date": "2026-12-06"
     }
   },
   "topics": [
@@ -611,6 +646,26 @@
     {
       "title": "Google'dan Üç Kat Daha Hızlı Sesli Yanıt: Gemini 4 Live",
       "date": "2026-12-04"
+    },
+    {
+      "title": "Mistral'den Dev Kod Tabanlarına Özel Ajan: Vibe",
+      "date": "2026-12-06"
+    },
+    {
+      "title": "OpenAI ve Anthropic'ten Ortak Şifreleme Bildirisi",
+      "date": "2026-12-06"
+    },
+    {
+      "title": "YouTube Tamamen Yapay Zekâ Müziklerinin Gelirini Kesiyor",
+      "date": "2026-12-06"
+    },
+    {
+      "title": "OpenAI Tarihi Matematik Problemini Çürüttü",
+      "date": "2026-12-06"
+    },
+    {
+      "title": "TSMC'den Çip Fabrikasına 100 Milyar Dolarlık Ek Yatırım",
+      "date": "2026-12-06"
     }
   ]
 }

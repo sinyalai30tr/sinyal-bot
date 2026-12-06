@@ -444,6 +444,65 @@
       "kaynak_notu": "Kaynak: Crunchyroll News",
       "file_id": "BAACAgQAAxkDAAMsaxOmZc9Wafejj6y7oAb00bE4IFYAAnseAALvmqFQRpZT4_mIEWA9BA",
       "message_id": 44
+    },
+    "6922c117": {
+      "id": "2026-12-06_01_mistral-den-dev-kod-tabanlarina-ozel-aja_tr",
+      "kanal": "sinyal",
+      "dil": "tr",
+      "video": "2026-12-06_01_mistral-den-dev-kod-tabanlarina-ozel-aja_tr.mp4",
+      "kapak": "2026-12-06_01_mistral-den-dev-kod-tabanlarina-ozel-aja_tr.jpg",
+      "olusturma": "2026-12-06T05:49:37",
+      "durum": "onay_bekliyor",
+      "baslik": "Mistral'den Dev Kod Tabanlarına Özel Ajan: Vibe",
+      "youtube_baslik": "Mistral Vibe Geldi #Shorts",
+      "aciklama": "Mistral, devasa kod tabanlarıyla başa çıkabilen yeni yapay zekâ ajanı Vibe'ı duyurdu. Yazılımcıların işi kolaylaşıyor mu?\n\n#yapayzeka #teknoloji #MistralAI #MistralVibe #yazilim #kodlama #Shorts",
+      "senaryo": "Mistral devasa kodlar için yeni ajanını tanıttı! Mistral Vibe adını verdiği yeni kodlama ajanı doğrudan büyük projelere odaklanıyor. Peki neden? Klasik modeller devasa dosya yığınları arasında hızla kaybolabiliyor. Vibe ise binlerce satırlık karmaşık kod tabanlarını derinlemesine analiz edebiliyor. Sizce yazılımı ajanlara devretmeli miyiz? Yorum yapın ve takip edin!",
+      "kaynaklar": [
+        {
+          "baslik": "Mistral Vibe: The coding agent for chonky codebases",
+          "url": "https://mistral.ai/products/vibe/",
+          "kaynak": "Hacker News",
+          "tartisma": "https://news.ycombinator.com/item?id=50774578"
+        }
+      ],
+      "dogrulanacaklar": [
+        "Vibe'ın açık kaynaklı olup olmadığı ve genel kullanıma açılış koşulları"
+      ],
+      "ses": "erkek",
+      "tts_motoru": "edge-tts",
+      "sure_sn": 29.2,
+      "paylasim_sonuclari": {},
+      "sahneler": [
+        {
+          "tip": "hook",
+          "ekran": "Mistral Vibe Duyuruldu",
+          "seslendirme": "Mistral devasa kodlar için yeni ajanını tanıttı!"
+        },
+        {
+          "tip": "bilgi",
+          "ekran": "Dev Kod Tabanlarına Özel",
+          "seslendirme": "Mistral Vibe adını verdiği yeni kodlama ajanı doğrudan büyük projelere odaklanıyor."
+        },
+        {
+          "tip": "soru",
+          "ekran": "Neden Bu Kadar Önemli?",
+          "seslendirme": "Peki neden? Klasik modeller devasa dosya yığınları arasında hızla kaybolabiliyor."
+        },
+        {
+          "tip": "bilgi",
+          "ekran": "Karmaşık Projelerde Tam Kontrol",
+          "seslendirme": "Vibe ise binlerce satırlık karmaşık kod tabanlarını derinlemesine analiz edebiliyor."
+        },
+        {
+          "tip": "kapanis",
+          "ekran": "Yazılım Değişiyor",
+          "seslendirme": "Sizce yazılımı ajanlara devretmeli miyiz? Yorum yapın ve takip edin!"
+        }
+      ],
+      "kategori": "Yeni Araç",
+      "kaynak_notu": "Kaynak: Hacker News",
+      "file_id": "BAACAgQAAxkDAAMtaxT3c34F3IUy0gGVm_KNa_Vo7cUAApohAAIwBahQqC9phbCaj8c9BA",
+      "message_id": 45
     }
   },
   "gecmis": [
