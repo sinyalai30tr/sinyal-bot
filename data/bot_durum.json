@@ -503,6 +503,71 @@
       "kaynak_notu": "Kaynak: Hacker News",
       "file_id": "BAACAgQAAxkDAAMtaxT3c34F3IUy0gGVm_KNa_Vo7cUAApohAAIwBahQqC9phbCaj8c9BA",
       "message_id": 45
+    },
+    "08e9acb5": {
+      "id": "2026-12-07_01_spy-x-family-4-sezon-duyuruldu_tr",
+      "kanal": "manga",
+      "dil": "tr",
+      "video": "2026-12-07_01_spy-x-family-4-sezon-duyuruldu_tr.mp4",
+      "kapak": "2026-12-07_01_spy-x-family-4-sezon-duyuruldu_tr.jpg",
+      "olusturma": "2026-12-07T05:59:54",
+      "durum": "onay_bekliyor",
+      "baslik": "Spy x Family 4. Sezon Duyuruldu",
+      "youtube_baslik": "Spy x Family 4. Sezon #Shorts",
+      "aciklama": "Spy x Family 4. sezonuyla 2027'de geri dönüyor! Detaylar videoda.\n\n#anime #animeturkiye #SpyxFamily #ForgerFamily #Shorts",
+      "senaryo": "Forger ailesi geri dönüyor, hazır mısınız? Spy x Family dördüncü sezonuyla ekranlara dönecek. Yeni sezon 2027 yılında Crunchyroll üzerinden izleyiciyle buluşacak. Ama asıl sürpriz şu: Fragmandaki detaylar şimdiden teorileri tetikledi. Siz en çok hangi karakteri özlediniz? Sen hangi sezonu bekliyorsun? Beğenmeyi ve takip etmeyi unutma!",
+      "kaynaklar": [
+        {
+          "baslik": "Spy×Family Anime Season 4 Streams Teaser",
+          "url": "https://www.animenewsnetwork.com/news/2026-12-06/spy-family-anime-season-4-streams-teaser/.244530",
+          "kaynak": "Anime News Network",
+          "tartisma": ""
+        },
+        {
+          "baslik": "Crunchyroll to Stream SPY x FAMILY Season 4 in 2027, Reveals Teaser Trailer",
+          "url": "https://animecorner.me/crunchyroll-to-stream-spy-x-family-season-4-in-2027-reveals-teaser-trailer/",
+          "kaynak": "Anime Corner",
+          "tartisma": ""
+        }
+      ],
+      "dogrulanacaklar": [
+        "Fragmandaki özel sahneler veya ek detaylar kontrol edilebilir."
+      ],
+      "ses": "erkek",
+      "tts_motoru": "edge-tts",
+      "sure_sn": 28.8,
+      "paylasim_sonuclari": {},
+      "sahneler": [
+        {
+          "tip": "hook",
+          "ekran": "Forger ailesi geri dönüyor!",
+          "seslendirme": "Forger ailesi geri dönüyor, hazır mısınız?"
+        },
+        {
+          "tip": "bilgi",
+          "ekran": "4. Sezon Onayı",
+          "seslendirme": "Spy x Family dördüncü sezonuyla ekranlara dönecek."
+        },
+        {
+          "tip": "rakam",
+          "ekran": "2027'de Yayında",
+          "seslendirme": "Yeni sezon 2027 yılında Crunchyroll üzerinden izleyiciyle buluşacak."
+        },
+        {
+          "tip": "soru",
+          "ekran": "En çokkimi özlediniz?",
+          "seslendirme": "Ama asıl sürpriz şu: Fragmandaki detaylar şimdiden teorileri tetikledi. Siz en çok hangi karakteri özlediniz?"
+        },
+        {
+          "tip": "kapanis",
+          "ekran": "Takip etmeyi unutma!",
+          "seslendirme": "Sen hangi sezonu bekliyorsun? Beğenmeyi ve takip etmeyi unutma!"
+        }
+      ],
+      "kategori": "Yeni Sezon",
+      "kaynak_notu": "Kaynak: Anime News Network, Anime Corner",
+      "file_id": "BAACAgQAAxkDAAMuaxZLXGz_lelALJlR73HVcDI3s-wAAk0hAAIwBbBQ-QOwaKRTYbk9BA",
+      "message_id": 46
     }
   },
   "gecmis": [
