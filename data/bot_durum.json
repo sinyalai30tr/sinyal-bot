@@ -568,6 +568,60 @@
       "kaynak_notu": "Kaynak: Anime News Network, Anime Corner",
       "file_id": "BAACAgQAAxkDAAMuaxZLXGz_lelALJlR73HVcDI3s-wAAk0hAAIwBbBQ-QOwaKRTYbk9BA",
       "message_id": 46
+    },
+    "66b9a5c9": {
+      "id": "2026-12-08_01_nvidia-microsoft-ve-openai-dan-ortak-yap_tr",
+      "kanal": "sinyal",
+      "dil": "tr",
+      "video": "2026-12-08_01_nvidia-microsoft-ve-openai-dan-ortak-yap_tr.mp4",
+      "kapak": "2026-12-08_01_nvidia-microsoft-ve-openai-dan-ortak-yap_tr.jpg",
+      "olusturma": "2026-12-08T05:52:26",
+      "durum": "onay_bekliyor",
+      "baslik": "Nvidia, Microsoft ve OpenAI'dan Ortak Yapay Zeka Ajanı Girişimi",
+      "youtube_baslik": "Devlerden Ortak Hamle #Shorts",
+      "aciklama": "Nvidia, Microsoft ve OpenAI yapay zeka ajanlarını birbirine bağlamak için güçlerini birleştirdi.\n\n#yapayzeka #OpenAI #Microsoft #Nvidia #teknoloji #YapayZekaAjanlari #Shorts",
+      "senaryo": "Yapay zeka devleri güçlerini birleştiriyor! Nvidia, Microsoft ve OpenAI, yapay zeka ajanlarını bağlamak için anlaştı. Peki bu iş birliği hayatımızı nasıl kolaylaştıracak? Sizce bu ortaklık sektörü nasıl etkiler? Yorumlarda buluşalım.",
+      "kaynaklar": [
+        {
+          "baslik": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+          "kaynak": "The Verge AI",
+          "tartisma": ""
+        }
+      ],
+      "dogrulanacaklar": [
+        "Girişimin tam adı ve dahil olan diğer şirketlerin listesi"
+      ],
+      "ses": "erkek",
+      "tts_motoru": "edge-tts",
+      "sure_sn": 20.2,
+      "paylasim_sonuclari": {},
+      "sahneler": [
+        {
+          "tip": "hook",
+          "ekran": "Yapay zeka devleri birleşti!",
+          "seslendirme": "Yapay zeka devleri güçlerini birleştiriyor!"
+        },
+        {
+          "tip": "bilgi",
+          "ekran": "Ortak standartlar geliyor",
+          "seslendirme": "Nvidia, Microsoft ve OpenAI, yapay zeka ajanlarını bağlamak için anlaştı."
+        },
+        {
+          "tip": "soru",
+          "ekran": "Ajanlar birlikte çalışacak",
+          "seslendirme": "Peki bu iş birliği hayatımızı nasıl kolaylaştıracak?"
+        },
+        {
+          "tip": "kapanis",
+          "ekran": "Takip etmeyi unutma!",
+          "seslendirme": "Sizce bu ortaklık sektörü nasıl etkiler? Yorumlarda buluşalım."
+        }
+      ],
+      "kategori": "Sektör Haberi",
+      "kaynak_notu": "Kaynak: The Verge AI",
+      "file_id": "BAACAgQAAxkDAAMvaxebG9Dn7N9nt70JUPcmqKfbuMUAAvEdAAIhqsFQiK-d6mdHkoA9BA",
+      "message_id": 47
     }
   },
   "gecmis": [

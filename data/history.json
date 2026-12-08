@@ -424,6 +424,41 @@
       "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
       "norm_title": "tsmc adds 100b to arizona factory because everyone is thirsty for chips",
       "date": "2026-12-06"
+    },
+    "https://theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect": {
+      "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
+      "norm_title": "nvidia microsoft and openai team up to connect ai agents",
+      "date": "2026-12-08"
+    },
+    "https://webrazzi.com/2026/12/07/apple-yapay-zeka-ajanlarina-ozel-bir-app-store-olusturmayi-degerlendiriyor": {
+      "title": "Apple, yapay zeka ajanlarına özel bir App Store oluşturmayı değerlendiriyor",
+      "norm_title": "apple yapay zeka ajanlarına özel bir app store oluşturmayı değerlendiriyor",
+      "date": "2026-12-08"
+    },
+    "https://theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store": {
+      "title": "Apple could build an App Store for AI agents",
+      "norm_title": "apple could build an app store for ai agents",
+      "date": "2026-12-08"
+    },
+    "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries": {
+      "title": "Instinct and DoorDash team up for agent-led deliveries",
+      "norm_title": "instinct and doordash team up for agent led deliveries",
+      "date": "2026-12-08"
+    },
+    "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up": {
+      "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+      "norm_title": "nvidia s secret deal with beijing regulators helped chinese ai labs catch up",
+      "date": "2026-12-08"
+    },
+    "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation": {
+      "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+      "norm_title": "vibe coding startup anything shuts down its ai app builder a year after reaching 100m valuation",
+      "date": "2026-12-08"
+    },
+    "https://webrazzi.com/2026/12/07/vibe-coding-girisimi-anything-yapay-zeka-destekli-uygulama-gelistirme-platformunu-kapatiyor": {
+      "title": "Vibe-coding girişimi Anything, yapay zeka destekli uygulama geliştirme platformunu kapatıyor",
+      "norm_title": "vibe coding girişimi anything yapay zeka destekli uygulama geliştirme platformunu kapatıyor",
+      "date": "2026-12-08"
     }
   },
   "topics": [
@@ -666,6 +701,26 @@
     {
       "title": "TSMC'den Çip Fabrikasına 100 Milyar Dolarlık Ek Yatırım",
       "date": "2026-12-06"
+    },
+    {
+      "title": "Nvidia, Microsoft ve OpenAI'dan Ortak Yapay Zeka Ajanı Girişimi",
+      "date": "2026-12-08"
+    },
+    {
+      "title": "Apple'dan Yapay Zeka Ajanlarına Özel App Store Adımı",
+      "date": "2026-12-08"
+    },
+    {
+      "title": "Instinct ve DoorDash'ten Ajan Destekli Teslimat Ortaklığı",
+      "date": "2026-12-08"
+    },
+    {
+      "title": "Nvidia ile Pekin Regülatörleri Arasında Gizli Anlaşma İddiası",
+      "date": "2026-12-08"
+    },
+    {
+      "title": "Vibe-Coding Girişimi Anything Faaliyetlerini Durdurdu",
+      "date": "2026-12-08"
     }
   ]
 }
