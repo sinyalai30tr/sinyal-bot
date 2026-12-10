@@ -459,6 +459,41 @@
       "title": "Vibe-coding girişimi Anything, yapay zeka destekli uygulama geliştirme platformunu kapatıyor",
       "norm_title": "vibe coding girişimi anything yapay zeka destekli uygulama geliştirme platformunu kapatıyor",
       "date": "2026-12-08"
+    },
+    "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work": {
+      "title": "Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work",
+      "norm_title": "google launches gemini minis cute assistants like dots and muse meant to help you with work",
+      "date": "2026-12-10"
+    },
+    "https://theverge.com/tech/1052532/google-gemini-ai-agent-work-minis": {
+      "title": "Google is rolling out its Gemini AI agent for work",
+      "norm_title": "google is rolling out its gemini ai agent for work",
+      "date": "2026-12-10"
+    },
+    "https://webrazzi.com/2026/12/09/canva-yeni-yapay-zeka-asistani-cora-yi-kullanima-sundu": {
+      "title": "Canva, yeni yapay zeka asistanı Cora'yı kullanıma sundu",
+      "norm_title": "canva yeni yapay zeka asistanı cora yı kullanıma sundu",
+      "date": "2026-12-10"
+    },
+    "https://webrazzi.com/2026/12/09/nothing-yapay-zeka-destekli-not-alabilen-kablosuz-kulakligi-ear-noteu-tanitti": {
+      "title": "Nothing, yapay zeka destekli not alabilen kablosuz kulaklığı Ear (note)'u tanıttı",
+      "norm_title": "nothing yapay zeka destekli not alabilen kablosuz kulaklığı ear note u tanıttı",
+      "date": "2026-12-10"
+    },
+    "https://claude.com/resources/articles/explore-artifacts": {
+      "title": "Anthropic announces Explore, a Claude artifacts app store",
+      "norm_title": "anthropic announces explore a claude artifacts app store",
+      "date": "2026-12-10"
+    },
+    "https://openai.com/index/violence-interventions-in-chatgpt": {
+      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+      "norm_title": "openai and moonshot partner to introduce earlier interventions to help prevent violence related harm",
+      "date": "2026-12-10"
+    },
+    "https://theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations": {
+      "title": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
+      "norm_title": "openai says chatgpt has new interventions for conversations involving a risk of violence to others",
+      "date": "2026-12-10"
     }
   },
   "topics": [
@@ -721,6 +756,26 @@
     {
       "title": "Vibe-Coding Girişimi Anything Faaliyetlerini Durdurdu",
       "date": "2026-12-08"
+    },
+    {
+      "title": "Google'dan Çalışma Hayatına Gemini Ajanı",
+      "date": "2026-12-10"
+    },
+    {
+      "title": "Canva'dan Yeni Asistan: Cora",
+      "date": "2026-12-10"
+    },
+    {
+      "title": "Nothing'den Not Alan Kulaklık: Ear (note)",
+      "date": "2026-12-10"
+    },
+    {
+      "title": "Claude İçin Uygulama Mağazası: Explore",
+      "date": "2026-12-10"
+    },
+    {
+      "title": "ChatGPT'de Yeni Dönem: Sohbeti Yarıda Kesiyor",
+      "date": "2026-12-10"
     }
   ]
 }

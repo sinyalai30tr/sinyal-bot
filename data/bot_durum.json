@@ -728,6 +728,66 @@
       "kaynak_notu": "Kaynak: Crunchyroll News, Anime News Network",
       "file_id": "BAACAgQAAxkDAAMwaxj1lg0PgMx-eQTlm7DqNKB8chgAAlIgAAIQbMlQPKERnpMeXlg9BA",
       "message_id": 48
+    },
+    "c1024da3": {
+      "id": "2026-12-10_01_google-dan-calisma-hayatina-gemini-ajani_tr",
+      "kanal": "sinyal",
+      "dil": "tr",
+      "video": "2026-12-10_01_google-dan-calisma-hayatina-gemini-ajani_tr.mp4",
+      "kapak": "2026-12-10_01_google-dan-calisma-hayatina-gemini-ajani_tr.jpg",
+      "olusturma": "2026-12-10T06:38:44",
+      "durum": "onay_bekliyor",
+      "baslik": "Google'dan Çalışma Hayatına Gemini Ajanı",
+      "youtube_baslik": "Google Gemini Ofise Geldi #Shorts",
+      "aciklama": "Google, iş hayatını kolaylaştıracak Gemini ajanlarını ve özelleştirilebilir Minis asistanlarını duyurdu. Ofiste yapay zekâ devri başlıyor.\n\n#yapayzeka #Google #Gemini #teknoloji #ofis #Shorts",
+      "senaryo": "Ofisteki tüm angarya işleri yapay zekâya devrediyoruz. Google, çalışma hayatı için tasarladığı Gemini ajanını Workspace ve Slack için kullanıma sundu. Asıl ilginç kısım şu: Ekipler artık Minis adında kendilerine özel mikro asistanlar üretebilecek. Siz günlük işlerinizi bu ajanlara devreder miydiniz? Takipte kalın.",
+      "kaynaklar": [
+        {
+          "baslik": "Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work",
+          "url": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/",
+          "kaynak": "TechCrunch AI",
+          "tartisma": ""
+        },
+        {
+          "baslik": "Google is rolling out its Gemini AI agent for work",
+          "url": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis",
+          "kaynak": "The Verge AI",
+          "tartisma": ""
+        }
+      ],
+      "dogrulanacaklar": [
+        "Minis ajanlarının ücretsiz Workspace hesaplarına açık olup olmadığı"
+      ],
+      "ses": "erkek",
+      "tts_motoru": "edge-tts",
+      "sure_sn": 24.8,
+      "paylasim_sonuclari": {},
+      "sahneler": [
+        {
+          "tip": "hook",
+          "ekran": "Ofis İşleri Devrediliyor",
+          "seslendirme": "Ofisteki tüm angarya işleri yapay zekâya devrediyoruz."
+        },
+        {
+          "tip": "bilgi",
+          "ekran": "Gemini Workspace İle Birlikte",
+          "seslendirme": "Google, çalışma hayatı için tasarladığı Gemini ajanını Workspace ve Slack için kullanıma sundu."
+        },
+        {
+          "tip": "bilgi",
+          "ekran": "Özel Minis Ajanları",
+          "seslendirme": "Asıl ilginç kısım şu: Ekipler artık Minis adında kendilerine özel mikro asistanlar üretebilecek."
+        },
+        {
+          "tip": "kapanis",
+          "ekran": "İşinizi Verir miydiniz?",
+          "seslendirme": "Siz günlük işlerinizi bu ajanlara devreder miydiniz? Takipte kalın."
+        }
+      ],
+      "kategori": "Model / Güncelleme",
+      "kaynak_notu": "Kaynak: TechCrunch AI, The Verge AI",
+      "file_id": "BAACAgQAAxkDAAMxaxpI9rOt45luvjtLDyFj7dua4yMAAsYgAAIQbNlQuGG9PWKeo3s9BA",
+      "message_id": 49
     }
   },
   "gecmis": [
