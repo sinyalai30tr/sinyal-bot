@@ -788,6 +788,65 @@
       "kaynak_notu": "Kaynak: TechCrunch AI, The Verge AI",
       "file_id": "BAACAgQAAxkDAAMxaxpI9rOt45luvjtLDyFj7dua4yMAAsYgAAIQbNlQuGG9PWKeo3s9BA",
       "message_id": 49
+    },
+    "2241147f": {
+      "id": "2026-12-11_01_resident-evil-anime-antolojisi-geliyor_tr",
+      "kanal": "manga",
+      "dil": "tr",
+      "video": "2026-12-11_01_resident-evil-anime-antolojisi-geliyor_tr.mp4",
+      "kapak": "2026-12-11_01_resident-evil-anime-antolojisi-geliyor_tr.jpg",
+      "olusturma": "2026-12-11T06:27:57",
+      "durum": "onay_bekliyor",
+      "baslik": "Resident Evil Anime Antolojisi Geliyor",
+      "youtube_baslik": "Resident Evil Animesi Duyuruldu! #Shorts",
+      "aciklama": "MAPPA, Wit Studio ve Orange bir arada! Resident Evil Fragments anime antolojisi resmen duyuruldu. Hangi bölümü daha çok merak ediyorsun?\n\n#anime #animeturkiye #ResidentEvil #MAPPA #WitStudio #Gaming #Shorts",
+      "senaryo": "MAPPA ve Wit Studio dev bir projede buluştu! Resident Evil evreni resmen animeye uyarlanıyor ve Resident Evil Fragments adlı antoloji serisi duyuruldu. Ama asıl sürpriz şu: Efsane stüdyolar MAPPA, Wit Studio ve stüdyo Orange projede farklı bölümler yönetecek. Toplam dokuz bölümden oluşacak serinin ilk üç bölümü Requiem sürümüyle yayınlanacak. Sence hangi stüdyonun bölümü daha iyi olacak? Takipte kalmayı unutma!",
+      "kaynaklar": [
+        {
+          "baslik": "Resident Evil Fragments Animated Anthology Series Announced Featuring Episodes by MAPPA, Wit Studio, Orange",
+          "url": "https://www.animenewsnetwork.com/news/2026-12-10/resident-evil-fragments-animated-anthology-series-announced-featuring-episodes-by-mappa-wit-studio-/.244676",
+          "kaynak": "Anime News Network",
+          "tartisma": ""
+        }
+      ],
+      "dogrulanacaklar": [
+        "Bölümlerin genel yayın tarihi ve platform dağıtım detayları"
+      ],
+      "ses": "erkek",
+      "tts_motoru": "edge-tts",
+      "sure_sn": 29.5,
+      "paylasim_sonuclari": {},
+      "sahneler": [
+        {
+          "tip": "hook",
+          "ekran": "DEV ANİME İŞBİRLİĞİ",
+          "seslendirme": "MAPPA ve Wit Studio dev bir projede buluştu!"
+        },
+        {
+          "tip": "bilgi",
+          "ekran": "RESIDENT EVIL ANİMESİ",
+          "seslendirme": "Resident Evil evreni resmen animeye uyarlanıyor ve Resident Evil Fragments adlı antoloji serisi duyuruldu."
+        },
+        {
+          "tip": "bilgi",
+          "ekran": "ÜÇ DEV STÜDYO",
+          "seslendirme": "Ama asıl sürpriz şu: Efsane stüdyolar MAPPA, Wit Studio ve stüdyo Orange projede farklı bölümler yönetecek."
+        },
+        {
+          "tip": "rakam",
+          "ekran": "TOPLAM DOKUZ BÖLÜM",
+          "seslendirme": "Toplam dokuz bölümden oluşacak serinin ilk üç bölümü Requiem sürümüyle yayınlanacak."
+        },
+        {
+          "tip": "kapanis",
+          "ekran": "HANGİ STÜDYO KAZANIR?",
+          "seslendirme": "Sence hangi stüdyonun bölümü daha iyi olacak? Takipte kalmayı unutma!"
+        }
+      ],
+      "kategori": "Duyuru",
+      "kaynak_notu": "Kaynak: Anime News Network",
+      "file_id": "BAACAgQAAxkDAAMyaxuX7z05DEAyI5IqzBLr03zuP80AAk0jAAJPrNhQ3uzeLpSbHTg9BA",
+      "message_id": 50
     }
   },
   "gecmis": [
