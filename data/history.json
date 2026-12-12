@@ -494,6 +494,51 @@
       "title": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
       "norm_title": "openai says chatgpt has new interventions for conversations involving a risk of violence to others",
       "date": "2026-12-10"
+    },
+    "https://openai.com/index/introducing-gpt-6-3-astra": {
+      "title": "GPT-6.3 Astra",
+      "norm_title": "gpt 6 3 astra",
+      "date": "2026-12-12"
+    },
+    "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence": {
+      "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+      "norm_title": "gpt 6 3 astra is 1 point behind claude fable 5 2 at 4x lower cost per task",
+      "date": "2026-12-12"
+    },
+    "https://theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra": {
+      "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+      "norm_title": "openai says gpt 6 3 astra now natively understands video and audio",
+      "date": "2026-12-12"
+    },
+    "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants": {
+      "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
+      "norm_title": "dario amodei wants to destroy open llms through the trace act",
+      "date": "2026-12-12"
+    },
+    "https://twitter.com/franzbruckhoff/status/2130839147124519241": {
+      "title": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
+      "norm_title": "us govt and frontier ai labs plotting to kill off open weight ai models",
+      "date": "2026-12-12"
+    },
+    "https://theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants": {
+      "title": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
+      "norm_title": "the homeview s first big update lets you chat with ai assistants like chatgpt and claude",
+      "date": "2026-12-12"
+    },
+    "https://webrazzi.com/2026/12/11/anthropic-claude-dueti-turkiye-dahil-153-ulkede-kullanima-sundu": {
+      "title": "Anthropic, Claude Duet'i Türkiye dahil 153 ülkede kullanıma sundu",
+      "norm_title": "anthropic claude duet i türkiye dahil 153 ülkede kullanıma sundu",
+      "date": "2026-12-12"
+    },
+    "https://producthunt.com/products/claude": {
+      "title": "Claude Duet",
+      "norm_title": "claude duet",
+      "date": "2026-12-12"
+    },
+    "https://theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video": {
+      "title": "Google’s SynthID Detector is checking for C2PA metadata now",
+      "norm_title": "google s synthid detector is checking for c2pa metadata now",
+      "date": "2026-12-12"
     }
   },
   "topics": [
@@ -776,6 +821,26 @@
     {
       "title": "ChatGPT'de Yeni Dönem: Sohbeti Yarıda Kesiyor",
       "date": "2026-12-10"
+    },
+    {
+      "title": "OpenAI Yeni Amiral Gemisi GPT-6.3 Astra'yı Duyurdu",
+      "date": "2026-12-12"
+    },
+    {
+      "title": "Açık Kaynak Yapay Zekâ Yasaklanıyor mu?",
+      "date": "2026-12-12"
+    },
+    {
+      "title": "Apple HomeView'a ChatGPT ve Claude Desteği Geldi",
+      "date": "2026-12-12"
+    },
+    {
+      "title": "Anthropic'in İş Ajanı Claude Duet Türkiye'de",
+      "date": "2026-12-12"
+    },
+    {
+      "title": "Google SynthID Artık C2PA ile Sahte İçerikleri Yakalıyor",
+      "date": "2026-12-12"
     }
   ]
 }

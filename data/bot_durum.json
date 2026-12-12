@@ -847,6 +847,77 @@
       "kaynak_notu": "Kaynak: Anime News Network",
       "file_id": "BAACAgQAAxkDAAMyaxuX7z05DEAyI5IqzBLr03zuP80AAk0jAAJPrNhQ3uzeLpSbHTg9BA",
       "message_id": 50
+    },
+    "e57a5e18": {
+      "id": "2026-12-12_01_openai-yeni-amiral-gemisi-gpt-6-3-astra-_tr",
+      "kanal": "sinyal",
+      "dil": "tr",
+      "video": "2026-12-12_01_openai-yeni-amiral-gemisi-gpt-6-3-astra-_tr.mp4",
+      "kapak": "2026-12-12_01_openai-yeni-amiral-gemisi-gpt-6-3-astra-_tr.jpg",
+      "olusturma": "2026-12-12T06:19:36",
+      "durum": "onay_bekliyor",
+      "baslik": "OpenAI Yeni Amiral Gemisi GPT-6.3 Astra'yı Duyurdu",
+      "youtube_baslik": "GPT-6.3 Astra Duyuruldu #Shorts",
+      "aciklama": "OpenAI yeni amiral gemisi modeli GPT-6.3 Astra'yı tanıttı! Doğrudan ses ve video işleyen model, 4 kat daha az maliyetle zirveye oynuyor.\n\n#yapayzeka #teknoloji #OpenAI #GPT6 #ChatGPT #Shorts",
+      "senaryo": "OpenAI yeni modeli GPT-6.3 Astra'yı resmen duyurdu! Bu model, ses ve videoları parçalamadan doğrudan işleyebilen ilk amiral gemisi. Asıl ilginç kısım şu: Görev başına maliyet neredeyse dört kat daha ucuz. Üstelik testlerde Claude Fable 5.2'nin sadece bir puan gerisinde yer alıyor. Sizce liderliği kim alır? Yorumlarda buluşalım, takip etmeyi unutmayın!",
+      "kaynaklar": [
+        {
+          "baslik": "GPT-6.3 Astra",
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+          "kaynak": "Hacker News, OpenAI News",
+          "tartisma": "https://news.ycombinator.com/item?id=50857431"
+        },
+        {
+          "baslik": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+          "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+          "kaynak": "Hacker News",
+          "tartisma": "https://news.ycombinator.com/item?id=50859326"
+        },
+        {
+          "baslik": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+          "kaynak": "The Verge AI",
+          "tartisma": ""
+        }
+      ],
+      "dogrulanacaklar": [
+        "Astra'nın son kullanıcılara ve API'ye tam erişim tarihi"
+      ],
+      "ses": "erkek",
+      "tts_motoru": "edge-tts",
+      "sure_sn": 30.2,
+      "paylasim_sonuclari": {},
+      "sahneler": [
+        {
+          "tip": "hook",
+          "ekran": "GPT-6.3 Astra Geldi!",
+          "seslendirme": "OpenAI yeni modeli GPT-6.3 Astra'yı resmen duyurdu!"
+        },
+        {
+          "tip": "bilgi",
+          "ekran": "Doğal Ses ve Video",
+          "seslendirme": "Bu model, ses ve videoları parçalamadan doğrudan işleyebilen ilk amiral gemisi."
+        },
+        {
+          "tip": "rakam",
+          "ekran": "4 Kat Düşük Maliyet",
+          "seslendirme": "Asıl ilginç kısım şu: Görev başına maliyet neredeyse dört kat daha ucuz."
+        },
+        {
+          "tip": "bilgi",
+          "ekran": "Zirveye Çok Yakın",
+          "seslendirme": "Üstelik testlerde Claude Fable 5.2'nin sadece bir puan gerisinde yer alıyor."
+        },
+        {
+          "tip": "kapanis",
+          "ekran": "Sizce Kim Kazanır?",
+          "seslendirme": "Sizce liderliği kim alır? Yorumlarda buluşalım, takip etmeyi unutmayın!"
+        }
+      ],
+      "kategori": "Model / Güncelleme",
+      "kaynak_notu": "Kaynak: Hacker News, The Verge AI",
+      "file_id": "BAACAgQAAxkDAAMzaxznereNYjczjQ0__Zkr9dmcj0IAAhwiAALSD-hQ_lRZPw_AUP89BA",
+      "message_id": 51
     }
   },
   "gecmis": [
