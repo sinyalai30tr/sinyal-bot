@@ -918,6 +918,78 @@
       "kaynak_notu": "Kaynak: Hacker News, The Verge AI",
       "file_id": "BAACAgQAAxkDAAMzaxznereNYjczjQ0__Zkr9dmcj0IAAhwiAALSD-hQ_lRZPw_AUP89BA",
       "message_id": 51
+    },
+    "12837613": {
+      "id": "2026-12-13_01_girl-meets-rock-tv-animesi-geliyor_tr",
+      "kanal": "manga",
+      "dil": "tr",
+      "video": "2026-12-13_01_girl-meets-rock-tv-animesi-geliyor_tr.mp4",
+      "kapak": "2026-12-13_01_girl-meets-rock-tv-animesi-geliyor_tr.jpg",
+      "olusturma": "2026-12-13T06:55:32",
+      "durum": "onay_bekliyor",
+      "baslik": "Girl Meets Rock TV Animesi Geliyor",
+      "youtube_baslik": "Girl Meets Rock Animesi Geliyor! #Shorts",
+      "aciklama": "Bocchi the Rock sevenleri ekran başına kilitleyecek yeni müzik animesi Girl Meets Rock duyuruldu! Üstelik arkasında A-1 Pictures var.\n\n#anime #manga #animeturkiye #GirlMeetsRock #A1Pictures #Shorts",
+      "senaryo": "Müzik temalı yeni bir anime bombası resmen patladı! Büyük beğeni toplayan Girl Meets Rock mangası ekranlara taşınıyor. Projeyi Kaguya-sama ve Solo Leveling ile tanıdığımız dev stüdyo A-1 Pictures hazırlıyor. Ama asıl sürpriz şu: Yönetmen koltuğunda sektörün başarılı ismi Takayuki Kikuchi oturuyor ve çıkış tarihi Temmuz 2027 olarak açıklandı. Bocchi tadında bir seri gelir mi? Yorumlarda buluşalım ve takip etmeyi unutma!",
+      "kaynaklar": [
+        {
+          "baslik": "Girl meets Rock! TV Anime Announced for July 2027",
+          "url": "https://crunchyroll.com/news/latest/2026/12/12/girl-meets-rock-tv-anime-announced-for-july-2027",
+          "kaynak": "Crunchyroll News, Google Haberler (anime)",
+          "tartisma": ""
+        },
+        {
+          "baslik": "Girl Meets Rock! Manga Gets TV Anime in July 2027",
+          "url": "https://www.animenewsnetwork.com/news/2026-12-12/girl-meets-rock-manga-gets-tv-anime-in-july-2027/.244707",
+          "kaynak": "Anime News Network, Google Haberler (anime)",
+          "tartisma": ""
+        },
+        {
+          "baslik": "Girl Meets Rock Anime Adaptation by A-1 Pictures, Psyde Kick Studio Announced",
+          "url": "https://animecorner.me/girl-meets-rock-anime-adaptation-by-a-1-pictures-psyde-kick-studio-announced/",
+          "kaynak": "Anime Corner",
+          "tartisma": ""
+        },
+        {
+          "baslik": "Web Manga 'Futsuu no Keion-bu' Gets TV Anime in Summer 2027",
+          "url": "https://myanimelist.net/news/75047425?_location=rss",
+          "kaynak": "MyAnimeList",
+          "tartisma": ""
+        }
+      ],
+      "dogrulanacaklar": [
+        "Yönetmen Takayuki Kikuchi'nin daha önceki projeleri resmi duyurudan kontrol edilmeli."
+      ],
+      "ses": "kadin",
+      "tts_motoru": "edge-tts",
+      "sure_sn": 29.1,
+      "paylasim_sonuclari": {},
+      "sahneler": [
+        {
+          "tip": "hook",
+          "ekran": "YENİ MÜZİK ANİMESİ GELİYOR!",
+          "seslendirme": "Müzik temalı yeni bir anime bombası resmen patladı!"
+        },
+        {
+          "tip": "bilgi",
+          "ekran": "A-1 Pictures İmzası",
+          "seslendirme": "Büyük beğeni toplayan Girl Meets Rock mangası ekranlara taşınıyor. Projeyi Kaguya-sama ve Solo Leveling ile tanıdığımız dev stüdyo A-1 Pictures hazırlıyor."
+        },
+        {
+          "tip": "bilgi",
+          "ekran": "Temmuz 2027 Yayında",
+          "seslendirme": "Ama asıl sürpriz şu: Yönetmen koltuğunda sektörün başarılı ismi Takayuki Kikuchi oturuyor ve çıkış tarihi Temmuz 2027 olarak açıklandı."
+        },
+        {
+          "tip": "kapanis",
+          "ekran": "Beklentiler Yüksek Mi?",
+          "seslendirme": "Bocchi tadında bir seri gelir mi? Yorumlarda buluşalım ve takip etmeyi unutma!"
+        }
+      ],
+      "kategori": "Duyuru",
+      "kaynak_notu": "Kaynak: Crunchyroll News, Anime News Network",
+      "file_id": "BAACAgQAAxkDAAM0ax5BZhb-JPh2gOH8CKQDZ9ZVnu0AAjYjAALSD_BQ_nWRjRPPmGk9BA",
+      "message_id": 52
     }
   },
   "gecmis": [
