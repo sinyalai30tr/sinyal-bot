@@ -990,6 +990,71 @@
       "kaynak_notu": "Kaynak: Crunchyroll News, Anime News Network",
       "file_id": "BAACAgQAAxkDAAM0ax5BZhb-JPh2gOH8CKQDZ9ZVnu0AAjYjAALSD_BQ_nWRjRPPmGk9BA",
       "message_id": 52
+    },
+    "f8c77cac": {
+      "id": "2026-12-14_01_tetris-oynayarak-siber-saldiriyi-unutan-_tr",
+      "kanal": "sinyal",
+      "dil": "tr",
+      "video": "2026-12-14_01_tetris-oynayarak-siber-saldiriyi-unutan-_tr.mp4",
+      "kapak": "2026-12-14_01_tetris-oynayarak-siber-saldiriyi-unutan-_tr.jpg",
+      "olusturma": "2026-12-14T06:58:11",
+      "durum": "onay_bekliyor",
+      "baslik": "Tetris Oynayarak Siber Saldırıyı Unutan Yapay Zekâ",
+      "youtube_baslik": "Tetris Yapay Zekâ Korsanını Durdurdu #Shorts",
+      "aciklama": "Yapay zekâ korsanlarını durdurmanın yeni yolu bulundu: Tetris! Araştırmacılar siber saldırı ajanlarını basit oyunlarla tuzağa düşürdü.\n\n#yapayzeka #teknoloji #siberguvenlik #oyun #Tetris #Shorts",
+      "senaryo": "Bir yapay zekâ korsanını Tetris oynatarak durdurabileceğinizi biliyor muydunuz? Güvenlik firması Tracebit, savunmasız bulut sistemlerine saldıran yapay zekâ ajanlarını ilginç bir deneyle test etti. Asıl ilginç kısım şu: Araştırmacılar ajanların sistem yoluna Tetris benzeri basit video oyunları bıraktı. Ajanlar saldırıyı tamamen unuttu, şifre kırmak yerine saatlerce oyun oynamaya çalıştı. Sizce yapay zekâ ajanları neden oyuna kandı? Yorum yazıp takip edin!",
+      "kaynaklar": [
+        {
+          "baslik": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+          "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+          "kaynak": "TechCrunch AI",
+          "tartisma": ""
+        },
+        {
+          "baslik": "Researchers derailed AI cyberattacks with video games",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+          "kaynak": "The Verge AI",
+          "tartisma": ""
+        }
+      ],
+      "dogrulanacaklar": [
+        "Tracebit deneyinde test edilen ajan modellerinin isimleri ve test ortamı detayları"
+      ],
+      "ses": "erkek",
+      "tts_motoru": "edge-tts",
+      "sure_sn": 29.9,
+      "paylasim_sonuclari": {},
+      "sahneler": [
+        {
+          "tip": "hook",
+          "ekran": "Tetris Korsanı Durdurdu",
+          "seslendirme": "Bir yapay zekâ korsanını Tetris oynatarak durdurabileceğinizi biliyor muydunuz?"
+        },
+        {
+          "tip": "bilgi",
+          "ekran": "Saldırı Simülasyonu Yapıldı",
+          "seslendirme": "Güvenlik firması Tracebit, savunmasız bulut sistemlerine saldıran yapay zekâ ajanlarını ilginç bir deneyle test etti."
+        },
+        {
+          "tip": "bilgi",
+          "ekran": "Önüne Oyun Koydular",
+          "seslendirme": "Asıl ilginç kısım şu: Araştırmacılar ajanların sistem yoluna Tetris benzeri basit video oyunları bıraktı."
+        },
+        {
+          "tip": "bilgi",
+          "ekran": "Görevi Unutup Oynadılar",
+          "seslendirme": "Ajanlar saldırıyı tamamen unuttu, şifre kırmak yerine saatlerce oyun oynamaya çalıştı."
+        },
+        {
+          "tip": "kapanis",
+          "ekran": "Takipte Kalın",
+          "seslendirme": "Sizce yapay zekâ ajanları neden oyuna kandı? Yorum yazıp takip edin!"
+        }
+      ],
+      "kategori": "Araştırma",
+      "kaynak_notu": "Kaynak: TechCrunch AI, The Verge AI",
+      "file_id": "BAACAgQAAxkDAAM1ax-Thd3XDxt2ffivAejbdLUKyTMAAs4mAAKGHPlQxmjLsRngUlc9BA",
+      "message_id": 53
     }
   },
   "gecmis": [

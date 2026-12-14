@@ -539,6 +539,36 @@
       "title": "Google’s SynthID Detector is checking for C2PA metadata now",
       "norm_title": "google s synthid detector is checking for c2pa metadata now",
       "date": "2026-12-12"
+    },
+    "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks": {
+      "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+      "norm_title": "researchers found that video games like tetris can hinder ai cyberattacks",
+      "date": "2026-12-14"
+    },
+    "https://theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games": {
+      "title": "Researchers derailed AI cyberattacks with video games",
+      "norm_title": "researchers derailed ai cyberattacks with video games",
+      "date": "2026-12-14"
+    },
+    "https://sid.ai/research/llm-output-vs-human-text": {
+      "title": "AI is writing the equivalent of the public internet every 15 days",
+      "norm_title": "ai is writing the equivalent of the public internet every 15 days",
+      "date": "2026-12-14"
+    },
+    "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models": {
+      "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+      "norm_title": "ai agent cracks hdmi s hdcp 2 x encryption with keys from 303 monitors",
+      "date": "2026-12-14"
+    },
+    "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content": {
+      "title": "Young viewers are losing interest in AI-made content",
+      "norm_title": "young viewers are losing interest in ai made content",
+      "date": "2026-12-14"
+    },
+    "https://wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98": {
+      "title": "OpenAI reportedly sees major revenue slowdown",
+      "norm_title": "openai reportedly sees major revenue slowdown",
+      "date": "2026-12-14"
     }
   },
   "topics": [
@@ -841,6 +871,26 @@
     {
       "title": "Google SynthID Artık C2PA ile Sahte İçerikleri Yakalıyor",
       "date": "2026-12-12"
+    },
+    {
+      "title": "Tetris Oynayarak Siber Saldırıyı Unutan Yapay Zekâ",
+      "date": "2026-12-14"
+    },
+    {
+      "title": "Yapay Zekâ Her 15 Günde Bir İnternet Boyutunda İçerik Üretiyor",
+      "date": "2026-12-14"
+    },
+    {
+      "title": "Yapay Zekâ HDMI Şifrelemesini Kırdı",
+      "date": "2026-12-14"
+    },
+    {
+      "title": "Genç İzleyiciler Yapay Zekâ Videolarından Soğuyor",
+      "date": "2026-12-14"
+    },
+    {
+      "title": "OpenAI Gelirlerinde Beklenmedik Yavaşlama",
+      "date": "2026-12-14"
     }
   ]
 }
